@@ -5,153 +5,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ (རྫོང་ཁ་/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        .policy a,
-        .policy a:visited,
-        .policy a:hover,
-        .policy a:active { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-<div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
-<div class="policy">
-    <h2>ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ (རྫོང་ཁ་)</h2>
-    <p>Bonsai Project / 盆栽企画 ("ང་བཅས་" ཡང་ན་ "ང་བཅས་ཀྱི་") གིས་ ང་བཅས་ཀྱིས་བཟོ་བཏོན་འབད་དེ་ བྱིན་མི་ སི་མཊ་ཕོན་གྱི་ ཨེབ་ ("Apps") ཆ་མཉམ་ ལག་ལེན་འཐབ་ནིའི་དོན་ལུ་ ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ ("Terms") འདི་ གཞི་བཙུགས་འབདཝ་ཨིན། (ཁྲིམས་ཡིག་འདི་གི་འོག་ལུ་ཚུད་པའི་ ཨེབ་ཀྱི་ཐོ་ཡིག་ ཁ་གསལ་གྱི་དོན་ལུ་ <a href="index.html">གདོང་ཤོག་</a> ལུ་ གཟིགས་གནང་)།</p>
-    
-    <h3>1. འཇུག་སྤྱོད་དང་ གཞུང་འབྲེལ་སྐད་ཡིག</h3>
-    <ul>
-        <li>ཁྲིམས་ཡིག་འདི་ ཨེབ་ ལག་ལེན་འཐབ་མི་ཆ་མཉམ་ལུ་ འཇུག་སྤྱོད་འབདཝ་ཨིན།</li>
-        <li>ཁྲིམས་ཡིག་འདི་གི་ ཉི་ཧོང་སྐད་ཀྱི་ པར་གཞི་འདི་ གཞུང་འབྲེལ་གྱི་པར་གཞི་ཨིན། ཉི་ཧོང་སྐད་ཀྱི་པར་གཞི་དང་ སྐད་སྒྱུར་འབད་ཡོད་པའི་ པར་གཞི་གང་རུང་གི་བར་ན་ གོ་དོན་མ་མཐུན་པ་ ཡང་ན་ ཁྱད་པར་རེ་ཐོན་པ་ཅིན་ ཉི་ཧོང་སྐད་ཀྱི་པར་གཞི་འདི་ གནད་དོན་ག་རའི་ནང་ གཙོ་བོར་བཟུང་དགོ།</li>
-    </ul>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_terms.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
+    <div class="policy">
+        <h2>ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ (རྫོང་ཁ་)</h2>
+        <p>Bonsai Project / 盆栽企画 (“ང་བཅས་” ཡང་ན་ “ང་བཅས་ཀྱི་”) གིས་ ཁྱབ་བསྒྲགས་དང་ གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཡོད་པའི་ ང་བཅས་ཀྱི་འགྲུལ་འཕྲིན་གློག་རིམ་ཚུ་ (“གློག་རིམ་ཚུ་”) ལག་ལེན་འཐབ་ཐངས་སྐྱོང་བའི་ ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་འདི་ (“ཁྲིམས་ཡིག་”) གཏན་འབེབས་བཟོཝ་ཨིན། ཁྲིམས་ཡིག་འདི་གིས་ཁྱབ་པའི་གློག་རིམ་ཚུ་གི་ཐོ་ཡིག་ངོ་མ་གཟིགས་ནིའི་དོན་ལུ་ ང་བཅས་ཀྱི་ <a href="https://mizotan.github.io/bonsaiproject/legal.html">ཁྲིམས་ལུགས་དྲ་སྒོ་</a> ལུ་གཟིགས་གནང་།</p>
 
-    <h3>2. ཆོག་ཐམ་དང་ རིག་རྩལ་བདག་དབང་།</h3>
-    <ul>
-        <li>ཨེབ་དང་ ཨེབ་ཀྱི་ནང་ན་ཡོད་པའི་ བཀོད་རིས་, ཚིག་ཡིག་, ཚད་རིས་, དང་ བྱུང་ཁུངས་ཨང་རྟགས་ (source code) ཚུ་རྩིས་ཏེ་ ནང་དོན་ཆ་མཉམ་གྱི་ འདྲ་བཤུས་དབང་ཆ་དང་ རིག་རྩལ་བདག་དབང་གཞན་ཚུ་ ང་བཅས་ལུ་ དབང་།</li>
-        <li>ང་བཅས་ཀྱིས་ ལག་ལེན་པ་ཚུ་ལུ་ ཨེབ་འདི་ རང་དོན་དང་ ཚོང་འབྲེལ་མིན་པའི་ དོན་ལུ་རྐྱངམ་ཅིག་ ཕབ་ལེན་འབད་དེ་ ལག་ལེན་འཐབ་ནིའི་ དོན་ལུ་ སྒེར་དབང་མིན་པ་དང་ གཞན་ལུ་སྤྲོད་མ་བཏུབ་པའི་ ཆོག་ཐམ་ཅིག་བྱིནམ་ཨིན།</li>
-    </ul>
-    
-    <h3>3. བཀག་ཆ་ཡོད་པའི་ བྱ་སྤྱོད།</h3>
-    <p>ཨེབ་ ལག་ལེན་འཐབ་པའི་སྐབས་ ལག་ལེན་པ་ཚུ་གིས་ འོག་ལུ་བཀོད་ཡོད་པའི་ བྱ་བ་ག་ཅི་ཡང་ འབད་ནི་མི་འོང་:</p>
-    <ul>
-        <li>ཨེབ་ཧྲིལ་བུའམ་ ཡང་ན་ དེའི་ཆ་ཤས་གང་རུང་ཅིག་ འདྲ་བཤུས་ཕབ་ནི་, ལེགས་བཅོས་འབད་ནི་, བསྟུན་སྒྲིག་འབད་ནི་, ཌི་ཀོམ་པཱይལ (decompile) འབད་ནི་, ཌིས་ཨེ་སེམ་བཱལ་ (disassemble) འབད་ནི་, ཡང་ན་ རི་བཱསི་ ཨིན་ཇི་ནི་ཡ་རིང་ (reverse engineering) འབད་ནི།</li>
-        <li>མི་འོས་པ་དང་ གནོད་ཉེན་ཅན་གྱི་ནང་དོན་, ཡང་ན་ གཞན་གྱི་ སྒེར་གསང་དབང་ཆ་དང་ མདངས་བསྒྲགས་དབང་ཆ་ཚུ་རྩིས་ཏེ་ ཐོབ་དབང་ཚུ་ལུ་ གནོད་པའི་ནང་དོན་ཚུ་ བཟོ་ནིའི་དོན་ལུ་ ཨེབ་ཀྱི་ པར་ཆས་ (camera), སྒྲ་འཛིན་ (microphone), ཡང་ན་ བཅོས་མའི་རིག་རྩལ་ (AI) གི་ ཁྱད་ཆོས་ (MediaPipe རྩིས་ཏེ་) ཚུ་ ལོག་སྤྱོད་འབད་ནི།</li>
-        <li>ང་བཅས་ཀྱི་ སར་བར་ ཡང་ན་ ཡོངས་འབྲེལ་ཚུ་ནང་, ཡང་ན་ ཨེབ་ཀྱི་ནང་ན་ཡོད་པའི་ གསུམ་པའི་ ཁྱབ་བསྒྲགས་ ཡང་ན་ དབྱེ་དཔྱད་ SDKs ཚུ་ནང་ གནང་བ་མེད་པར་ འཛུལ་ཞུགས་འབད་ནི་ ཡང་ན་ དེ་ཚུའི་ལཱ་འགན་ལུ་ བར་ཆད་རྐྱབ་ནི།</li>
-        <li>ཆ་གནས་ཡོད་པའི་ ཁྲིམས་དང་ སྒྲིག་གཞི་, མི་མང་སྒྲིག་ལམ་དང་ བཟང་སྤྱོད་, ཡང་ན་ Google Play བཟུམ་མའི་ སྡིངས་ཆའི་སྒྲིག་ལམ་ཚུ་དང་ འགལ་བའི་ བྱ་སྤྱོད་གཞན་ག་ཅི་ནང་ཡང་ བཅའ་མར་གཏོགས་ནི།</li>
-    </ul>
-    
-    <h3>4. ཁས་ལེན་མེད་པ་དང་ འགན་འཁྲི་ཚད་འཛིན།</h3>
-    <ul>
-        <li>ཨེབ་ཚུ་ "ཡོད་ཚུགས་ (AS IS)" དང་ "ཐོབ་ཚུགས་ (AS AVAILABLE)" གི་ཐོག་ལུ་ སྤྲོ་སྟོན་གྱི་ དོན་ལུ་རྐྱངམ་ཅིག་ (བཅོས་མའི་ འབྲས་བུ་དང་ ཉམས་མྱོང་ཚུ་རྩིས་ཏེ་) བྱིནམ་ཨིན། ང་བཅས་ཀྱིས་ ཨེབ་འདི་གི་ ངེས་བདེན་, ཆ་ཚང་, བློ་གཏད་, ཡང་ན་ དམིགས་བསལ་གྱི་ དོན་དག་ག་ཅི་གི་དོན་ལུ་ཡང་ འོས་འཚམས་ཡོད་མེད་ཀྱི་ ཐད་ལུ་ ཁ་གསལ་ལམ་ ཤུགས་བསྟན་གྱི་ ཉེན་ལེན་ག་ཅི་ཡང་ མི་འབད།</li>
-        <li>ཨེབ་ཚུ་ ལག་ལེན་འཐབ་པའི་ ཡང་ན་ ལག་ལེན་འཐབ་མ་ཚུགས་པའི་ རྒྱུ་མཚན་གྱིས་ འབྱུང་མི་ ཐད་ཀར་, ཐད་ཀར་མིན་པ་, བར་ཆད་, ཤུལ་འབྱུང་, ཡང་ན་ དམིགས་བསལ་གྱི་ གནོད་སྐྱོན་ ཡང་ན་ གྱོང་རྒུད་ (གནད་སྡུད་ བརླག་སྟོར་ཤོར་ནི་, ཅ་ཆས་ མི་བཏུབ་འགྱོ་ནི་, ཡང་ན་ སེམས་སྡུག་ ཚུ་རྩིས་ཏེ་) ག་ཅི་ལུ་ཡང་ ང་བཅས་ལུ་ འགན་འཁྲི་མེད།</li>
-    </ul>
-    
-    <h3>5. ཨེབ་ནང་ལུ་ ཉོ་སྤྱོད་ (ཡོད་པའི་སྐབས་)</h3>
-    <ul>
-    <li>གཞན་གསལ་སྟོན་མ་འབད་ཚུན་ མཉེན་ཆས་ནང་ཉོ་སྒྲུབ་ (ཁྱབ་བསྒྲགས་བཏོན་གཏང་ནི་ ཡང་ན་ ཁྱད་ཆོས་ཁ་སྐོང་ཁ་ཕྱེ་ནི་) དེ་ ཐེངས་གཅིག་ཉོ་སྒྲུབ་ཨིནམ་ལས་ དུས་བཀག་དངུལ་སྤྲོད་དང་རང་བཞིན་བསྐྱར་གསོ་མེད།</li>
-    <li>དངུལ་སྤྲོད་ག་ར་ Google Play བཟུམ་གྱི་འབྲེལ་ཡོད་ས་སྒོའི་དངུལ་སྤྲོད་ལམ་ལུགས་བརྒྱུད་དེ་ལག་ལེན་འཐབ་ཨིན། སྒུག་བཞིན་པའི་ (Pending) དངུལ་སྤྲོད་ཐབས་ལམ་ལག་ལེན་འཐབ་པ་ཅིན་ ས་སྒོའི་ནང་དངུལ་སྤྲོད་གཏན་འཁེལ་དང་ཉོ་སྒྲུབ་ངོས་ལེན་ཚར་བའི་ཤུལ་ལས་རྐྱངམ་གཅིག་ཆོག་ཐམ་དང་ཁྱབ་བསྒྲགས་མེད་པའི་གནས་སྟངས་བྱིན་ཨིན།</li>
-    <li>མཉེན་ཆས་ལོག་བཙུགས་པའམ་ཐབས་འཕྲུལ་སྤོ་སོར་འབད་བའི་སྐབས་ ཉོ་སྒྲུབ་འབད་སའི་ས་སྒོའི་རྩིས་ཐོ་གཅིག་པ་ (དཔེར་ན་ Google རྩིས་ཐོ་) ཐོག་ནང་འཛུལ་འབད་དེ་ ཨོན་ལའིན་ནང་མཉེན་ཆས་ཕྱེ་བའམ་ "Restore Purchase" ལག་ལེན་འཐབ་སྟེ་ ཉོ་སྒྲུབ་ཐོབ་དབང་སླར་གསོ་འབད་ཚུགས།</li>
-    <li>ས་སྒོའི་སྒྲིག་གཞི་ཡང་ན་ཁྲིམས་ལུགས་ཀྱིས་དགོས་མཁོ་མེད་པ་ཅིན་ ཉོ་སྒྲུབ་ཚར་བའི་དོན་ལུ་དངུལ་ལོག་སྤྲོད་དང་བརྗེ་སོར་མི་འབད། ས་སྒོའི་ཐོག་ལས་དངུལ་ལོག་སྤྲོད་དམ་ཆ་མེད་བཏང་པ་ཅིན་ ཨོན་ལའིན་བརྟག་དཔྱད་སྐབས་ཁྱབ་བསྒྲགས་མེད་པའི་ཐོབ་དབང་ཆ་མེད་བཏང་སྟེ་ རིན་མེད་ (ཁྱབ་བསྒྲགས་ཡོད་པའི་) ཐོན་རིམ་ལུ་ལོག་འགྱོ་འོང་།</li>
-  </ul>
-    
-    <h3>6. ཁྲིམས་ཡིག་འདི་ལུ་ བསྒྱུར་བཅོས།</h3>
-    <ul>
-        <li>ང་བཅས་ཀྱིས་ དགོས་མཁོ་དང་བསྟུན་ཏེ་ ཁྲིམས་ཡིག་འདི་ ལེགས་བཅོས་འབད་ནི་ཨིན། ལེགས་བཅོས་འབད་ཡོད་པའི་ ཁྲིམས་ཡིག་གང་རུང་ གསལ་བསྒྲགས་འབད་བའི་སྐབས་ ཡང་ན་ ང་བཅས་ཀྱིས་ གསལ་བཀོད་འབད་ཡོད་པའི་ ལག་ལེན་འཐབ་པའི་ ཚེས་གྲངས་ལས་ ནུས་པ་འཐོན་འོང་།</li>
-    </ul>
+        <h3>1. ལག་ལེན་ཁྱབ་ཚད་དང་ གཙོ་བོའི་སྐད་ཡིག</h3>
+        <p>ཁྲིམས་ཡིག་འདི་ གློག་རིམ་ཚུ་ལག་ལེན་འཐབ་མི་ཆ་མཉམ་ལུ་འཇུགཔ་ཨིན། <a href="ja_terms.html">ཁྲིམས་ཡིག་འདི་གི་ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་</a> དེ་ གཞུང་འབྲེལ་དང་ཁྲིམས་མཐུན་གྱི་ཡིག་ཆ་ཨིན། ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་དང་ སྐད་སྒྱུར་གཞན་གང་རུང་བར་ན་ མ་མཐུན་པ་ཡང་ན་ གོ་དོན་ཁྱད་པར་བྱུང་པ་ཅིན་ གནད་དོན་ཆ་མཉམ་ནང་ ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་དེ་གཙོ་བོར་འཛིན་ནི་ཨིན།</p>
 
-    <h3>7. ཁྲིམས་ལུགས་དང་ ཁྲིམས་ཁང་གི་དབང་ཚད།</h3>
-    <ul>
-        <li>ཁྲིམས་ཡིག་འདི་ ཉི་ཧོང་གི་ ཁྲིམས་ལུགས་དང་འཁྲིལ་ཏེ་ སྐྱོང་བ་ཨིན། ཨེབ་དང་ འབྲེལ་བ་ཡོད་པའི་ རྩོད་རྙོག་ག་ཅི་ལུ་ཡང་ ཊོ་ཀི་ཡོ་ རྫོང་ཁག་ཁྲིམས་ཁང་ (Tokyo District Court) ལུ་ འགོ་ཐོག་ཁྲིམས་ཁང་ སྦེ་ དབང་ཚད་རྐྱང་འཛིན་ ཡོདཔ་ཨིན།</li>
-    </ul>
+        <h3>2. ཆོག་ཐམ་དང་ རིག་རྩལ་རྒྱུ་དངོས་ཀྱི་ཐོབ་དབང</h3>
+        <p>གློག་རིམ་ཚུ་དང་ དེ་གི་ནང་དོན་ཆ་མཉམ་ (བཀོད་རིས་དང་ ཡིག་གཟུགས་ པར་རིས་ འབྱུང་ཁུངས་ཨང་རྟགས་ཚུ་རྩིས་ཏེ་) གི་པར་དབང་དང་རིག་རྩལ་རྒྱུ་དངོས་ཀྱི་ཐོབ་དབང་ཆ་མཉམ་ ང་བཅས་ལུ་དབང་ཨིན། ང་བཅས་ཀྱིས་ ལག་ལེན་པ་ཚུ་ལུ་ སྒེར་དང་ཚོང་འབྲེལ་མིན་པའི་དམིགས་ཡུལ་རྐྱངམ་གཅིག་གི་དོན་ལུ་ གློག་རིམ་ཚུ་ཕབ་ལེན་དང་ལག་ལེན་འཐབ་ནིའི་ སྒེར་དབང་མིན་ཞིང་བརྒྱུད་སྤྲོད་མི་ཆོག་པའི་ཆོག་ཐམ་སྤྲོདཔ་ཨིན།</p>
 
-    <h3>8. འབྲེལ་བ་འཐབ་ས།</h3>
-    <p>ཁྱོད་ལུ་ དྲི་བ་ ཡང་ན་ འདྲི་དཔྱད་ ག་ཅི་ཡོད་རུང་ ང་བཅས་ལུ་ bonsai.project.2026@gmail.com ཐོག་ལས་ འབྲེལ་བ་འཐབ་གནང་།</p>
-    
-    <p>མཐའ་མཇུག་ དུས་མཐུན་བཟོ་ཡོད་པའི་ཚེས་གྲངས་ / ལག་ལེན་འཐབ་པའི་ཚེས་གྲངས་: སྤྱི་ལོ་ ༢༠༢༦ ཟླ་ ༡༢ ཚེས་ ༧</p>
-</div>
+        <h3>3. བཀག་དམ་ཅན་གྱི་བྱ་སྤྱོད་ཚུ</h3>
+        <p>གློག་རིམ་ཚུ་ལག་ལེན་འཐབ་སྐབས་ ལག་ལེན་པ་ཚུ་གིས་གཤམ་གསལ་བྱ་སྤྱོད་གང་ཡང་འབད་མི་ཆོག།</p>
+        <ul>
+            <li>གློག་རིམ་ཆ་ཚང་ཡང་ན་ཆ་ཤས་གང་རུང་ འདྲ་བཤུས་དང་ བསྒྱུར་བཅོས་ ལེགས་བཅོས་ ཨང་རྟགས་བཤིག་ནི་ (decompile / disassemble) ཡང་ན་ལྡོག་ཕྱོགས་བཟོ་རིག་ (reverse engineer) འབད་ནི།</li>
+            <li>པར་ཆས་དང་ སྐད་བརྒྱུད་ AI ཁྱད་ཆོས་ (MediaPipe རྩིས་ཏེ་) ཡང་ན་ལག་ལེན་པའི་བར་གྱི་འབྲེལ་བ་/བགོ་བཤའི་ཁྱད་ཆོས་ཚུ་ ལོག་སྤྱོད་འབད་དེ་ མི་འོས་པ་དང་གནོད་པ་ཅན་ ཡང་ན་གཞན་གྱི་ཐོབ་དབང་ (སྒེར་གསང་དང་པར་རིས་ཐོབ་དབང་རྩིས་ཏེ་) ལུ་གནོད་པའི་ནང་དོན་བཟོ་ནི་དང་གཏང་ནི་ བགོ་བཤའ་འབད་ནི་ ཡང་ན་གཞན་ལུ་སུན་གཙེར་དང་ གནང་བ་མེད་པར་སྒེར་གྱི་ཡང་ན་གསང་བའི་བརྡ་དོན་གཏང་ནི།</li>
+            <li>གནང་བ་མེད་པར་ ང་བཅས་ཀྱི་སར་བར་ཡང་ན་དྲ་རྒྱ་ ཡང་ན་གློག་རིམ་ནང་ལག་ལེན་འཐབ་པའི་ ཁྱབ་བསྒྲགས་དང་དངུལ་སྤྲོད་ དབྱེ་ཞིབ་ཀྱི་ཕྱི་མིའི་ SDK ཚུ་ནང་འཛུལ་སྤྱོད་འབད་ནི་ ཡང་ན་དེ་ཚུའི་ལག་ལེན་ལུ་བར་ཆད་བཟོ་ནི།</li>
+            <li>འབྲེལ་ཡོད་ཁྲིམས་ལུགས་དང་ མི་མང་སྒྲིག་ལམ་དང་ཀུན་སྤྱོད་ ཡང་ན་ Google Play བཟུམ་གྱི་སྟེགས་བུའི་སྲིད་བྱུས་དང་འགལ་བའི་བྱ་སྤྱོད་གཞན་གང་རུང་འབད་ནི།</li>
+        </ul>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>4. ཁག་ཐེག་དགོངས་ཡངས་དང་ འགན་འཁྲི་ཚད་འཛིན</h3>
+        <p>གློག་རིམ་ཚུ་ སྤྲོ་བ་དང་མཐོང་སྣང་/འདྲ་བཟོའི་དམིགས་ཡུལ་གྱི་དོན་ལུ་ “ཡོད་པ་བཞིན་” (“AS IS”) དང་ “ཐོབ་ཚུགས་པ་བཞིན་” (“AS AVAILABLE”) སྤྲོདཔ་ཨིན་ (གློག་རིམ་དེ་ཅོག་ཙེའི་ཆུ་ཚོད་ཡང་ན་རམ་འདེགས་ལག་ཆས་སྦེ་ལག་ལེན་འཐབ་རུང་ ང་བཅས་ཀྱིས་གཏན་འཁེལ་དང་ རྒྱུན་ཆད་མེད་པའི་ཐོབ་ཚུགས་ ཡང་ན་ཚོང་འབྲེལ་དང་གལ་ཆེའི་ལག་ལེན་གྱི་འོས་འབབ་ལུ་ཁག་ཐེག་མི་འབད)། ང་བཅས་ཀྱིས་གཏན་འཁེལ་དང་ ཆ་ཚང་ བློ་གཏད་ ཡང་ན་དམིགས་བསལ་དམིགས་ཡུལ་གྱི་འོས་འབབ་སྐོར་ལུ་ གསལ་བཤད་ཡང་ན་ཤུགས་བསྟན་གྱི་ཁག་ཐེག་གང་ཡང་མི་སྤྲོད།</p>
+        <p>ང་བཅས་ཀྱི་བསམ་བཞིན་འགལ་འཛོལ་ཡང་ན་ ལྷོད་གཡེང་ཚབས་ཆེན་ལས་བྱུང་བ་མ་གཏོགས་ ཡང་ན་ཇ་པཱན་གྱི་ཉོ་སྤྱོད་པའི་གན་རྒྱ་ཁྲིམས་ལུགས་དང་ ངེས་པར་བརྩི་དགོ་པའི་ཉོ་སྤྱོད་པ་སྲུང་སྐྱོབ་ཁྲིམས་ལུགས་གཞན་གྱི་འོག་ལུ་ འགན་འཁྲི་ཕྱིར་འཐེན་འབད་མི་ཆོག་པའི་གནས་སྟངས་མ་གཏོགས་ གནད་སྡུད་བརླག་སྟོར་དང་ ཅ་ཆས་སྐྱོན་ཤོར་ སེམས་ཁམས་གནོད་སྐྱོན་ ཡང་ན་འབྲེལ་བ་དང་བགོ་བཤའི་ཁྱད་ཆོས་བརྒྱུད་དེ་ལག་ལེན་པའི་བར་གྱི་རྩོད་རྙོག་ཚུ་རྩིས་ཏེ་ གློག་རིམ་ལག་ལེན་འཐབ་པ་ཡང་ན་ལག་ལེན་འཐབ་མ་ཚུགས་པ་ལས་བྱུང་བའི་གནོད་སྐྱོན་གང་ཡང་ལུ་ ང་བཅས་ཀྱིས་འགན་འཁྲི་མི་འབག། ང་བཅས་ལུ་འགན་འཁྲི་ཕོག་སྐབས་ (བསམ་བཞིན་འགལ་འཛོལ་ཡང་ན་ལྷོད་གཡེང་ཚབས་ཆེན་མ་གཏོགས་) ང་བཅས་ཀྱི་བསྡོམས་འགན་འཁྲི་དེ་ འབྲེལ་ཡོད་གློག་རིམ་གྱི་དོན་ལུ་ ལག་ལེན་པ་གིས་མཐའ་མ་སྤྲོད་པའི་གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཀྱི་དངུལ་འབོར་ལས་མི་བརྒལ་བར་ཚད་འཛིན་འབདཝ་ཨིན།</p>
 
-<div class="policy">
-    <h2>TERMS OF SERVICE (English)</h2>
-<p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of all smartphone applications ("Apps") developed and provided by us. For a specific list of the Apps covered by these Terms, please refer to the <a href="index.html">home terms page</a>.</p>
+        <h3>5. གློག་རིམ་ནང་ཉོ་སྒྲུབ་དང་ བྱ་དགའི་ཁྱད་ཆོས་ཚུ་ (འབྲེལ་ཡོད་སྐབས)</h3>
+        <ul>
+            <li><strong>ཐེངས་གཅིག་ཉོ་སྒྲུབ་རྐྱངམ་གཅིག:</strong> གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཆ་མཉམ་ (དཔེར་ན་ ཁྱབ་བསྒྲགས་བཏོན་གཏང་ནི་ཡང་ན་ཁྱད་ཆོས་ཁ་སྐོང་ཁ་ཕྱེ་ནི་) དེ་ ཐེངས་གཅིག་ཉོ་སྒྲུབ་དང་མི་རྫོགས་པའི་ (non-consumable) ཉོ་སྒྲུབ་རྐྱངམ་གཅིག་ཨིན། ང་བཅས་ཀྱིས་བསྐྱར་འཁོར་མངགས་ཉོ་དང་ རང་བཞིན་བསྐྱར་གསོ་ ཡང་ན་ gacha བཟུམ་གྱི་སྟེས་དབང་དངུལ་སྤྲོད་ལམ་ལུགས་མི་སྤྲོད།</li>
+            <li><strong>དངུལ་སྤྲོད་ལས་སྦྱོར་དང་ བསྒུག་བཞིན་པའི་ཉོ་སྒྲུབ་ (Pending):</strong> དངུལ་སྤྲོད་ཆ་མཉམ་ Google Play བཟུམ་གྱི་འབྲེལ་ཡོད་སྟེགས་བུའི་དངུལ་སྤྲོད་ལམ་ལུགས་བརྒྱུད་དེ་ལས་སྦྱོར་འབདཝ་ཨིན། བསྒུག་བཞིན་པའི་གནས་སྟངས་ནང་འཛུལ་བའི་དངུལ་སྤྲོད་ཐབས་ལམ་ (དཔེར་ན་ སྟབས་བདེ་ཚོང་ཁང་ཡང་ན་ཁ་པར་ཞབས་ཏོག་བརྒྱུད་དེ་སྤྲོད་པ་) ཚུ་གི་དོན་ལུ་ སྟེགས་བུ་ཐོག་དངུལ་སྤྲོད་གཏན་འཁེལ་དང་ཉོ་སྒྲུབ་ངོས་ལེན་མཇུག་བསྡུ་ཚར་བའི་ཤུལ་ལས་རྐྱངམ་གཅིག་ ཆོག་ཐམ་དང་ཁྱབ་བསྒྲགས་མེད་པའི་གནས་སྟངས་སྤྲོདཔ་ཨིན།</li>
+            <li><strong>ཉོ་སྒྲུབ་བསྐྱར་གསོ:</strong> གློག་རིམ་བསྐྱར་དུ་གཞི་བཙུགས་འབད་བ་ཡང་ན་ཅ་ཆས་སོར་བ་ཅིན་ ཉོ་སྒྲུབ་སྐབས་ལག་ལེན་འཐབ་པའི་སྟེགས་བུའི་རྩིས་ཐོ་གཅིག་པ་ (དཔེར་ན་ Google རྩིས་ཐོ་) གིས་ནང་འཛུལ་འབད་དེ་ དྲ་ཐོག་ལུ་གློག་རིམ་ཁ་ཕྱེ་བ་ཡང་ན་ “ཉོ་སྒྲུབ་བསྐྱར་གསོ་ (Restore Purchase)” ཁྱད་ཆོས་ལག་ལེན་འཐབ་སྟེ་ ཉོ་ཡོད་པའི་ཐོབ་དབང་ཚུ་བསྐྱར་གསོ་འབད་ཚུགས།</li>
+            <li><strong>ཆོག་ཐམ་ཁྱབ་ཚད:</strong> ཉོ་ཡོད་པའི་ཐོབ་དབང་ཚུ་ ཉོ་སའི་སྟེགས་བུ་ (Google Play) དང་ འབྲེལ་ཡོད་གློག་རིམ་ནང་རྐྱངམ་གཅིག་ནུས་པ་ཡོདཔ་ལས་ ལག་ལེན་ལམ་ལུགས་ཡང་ན་སྟེགས་བུ་གཞན་ལུ་སྤོ་བཤུད་འབད་མི་ཚུགས། OS ཁྱད་ཚད་འགྱུར་བ་ཡང་ན་གློག་རིམ་མཚམས་འཇོག་བྱུང་པ་ཅིན་ རྟག་བརྟན་ཐོབ་ཚུགས་པའི་ཁག་ཐེག་མི་འབད།</li>
+            <li><strong>དངུལ་ཕྱིར་སློག་དང་ ཆ་མེད་བཏང་ནི:</strong> སྟེགས་བུའི་སྲིད་བྱུས་ཡང་ན་ཁྲིམས་ལུགས་ཀྱིས་དགོས་མཁོ་བཀོད་པ་མ་གཏོགས་ མཇུག་བསྡུ་ཚར་བའི་ཉོ་སྒྲུབ་ཚུ་གི་དོན་ལུ་ དངུལ་ཕྱིར་སློག་དང་ ཞུ་གཏུག་ ཡང་ན་བརྗེ་སོར་ངོས་ལེན་མི་འབད། སྟེགས་བུ་བརྒྱུད་དེ་ཉོ་སྒྲུབ་དེ་དངུལ་ཕྱིར་སློག་དང་ ཆ་མེད་ ཡང་ན་ཕྱིར་འཐེན་འབད་པ་ཅིན་ དྲ་ཐོག་བདེན་དཔྱད་སྐབས་ཁྱབ་བསྒྲགས་མེད་པའི་གནས་སྟངས་དང་ཁ་ཕྱེ་བའི་ཁྱད་ཆོས་ཚུ་ཕྱིར་འཐེན་འབད་དེ་ གློག་རིམ་དེ་རིན་མེད་ (ཁྱབ་བསྒྲགས་ཡོད་པའི་) པར་གཞི་ལུ་ལོག་འགྱོ་འོང་།</li>
+            <li><strong>བྱ་དགའི་ཁྱབ་བསྒྲགས་བརྒྱུད་དེ་ གནས་སྐབས་ཁ་ཕྱེ་ནི:</strong> བྱ་དགའི་བརྙན་འཕྲིན་ཁྱབ་བསྒྲགས་བལྟ་སྟེ་ཐོབ་པའི་གནས་སྐབས་ཁྱད་ཆོས་ཁ་ཕྱེ་བ་དེ་ དུས་ཚོད་ཚད་འཛིན་ཅན་ཨིནམ་མ་ཚད་ ཐེངས་གཅིག་གློག་རིམ་ནང་ཉོ་སྒྲུབ་ལས་ཐོབ་པའི་རྟག་བརྟན་ཁ་ཕྱེ་བ་དང་སོ་སོ་ཨིན།</li>
+        </ul>
 
-<h3>1. Applicability and Governing Language</h3>
-<ul>
-    <li>These Terms apply to all users of the Apps.</li>
-    <li>The Japanese version of these Terms is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</li>
-</ul>
+        <h3>6. ཁྲིམས་ཡིག་འདི་བསྒྱུར་བཅོས</h3>
+        <p>དགོས་མཁོ་དང་འཁྲིལ་ ང་བཅས་ཀྱིས་ཁྲིམས་ཡིག་འདི་བསྒྱུར་བཅོས་འབད་འོང་། གལ་ཆེའི་འགྱུར་བ་ཚུ་གི་དོན་ལུ་ གློག་རིམ་ཡང་ན་ང་བཅས་ཀྱི་དྲ་ཚིགས་བརྒྱུད་དེ་ ལག་ལེན་པ་ཚུ་ལུ་སྔོན་བརྡ་སྤྲོད་ནི་ཨིན། བསྒྱུར་བཅོས་འབད་བའི་ཁྲིམས་ཡིག་དེ་ ཡོངས་བསྒྲགས་འབད་བའི་སྐབས་ཡང་ན་ང་བཅས་ཀྱིས་གཏན་འབེབས་འབད་བའི་ཚེས་གྲངས་ལས་འགོ་བཙུགས་ཏེ་ནུས་པ་ཐོནམ་ཨིན།</p>
 
-<h3>2. License and Intellectual Property Rights</h3>
-<ul>
-    <li>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps, including designs, text, graphics, and source code, belong to us.</li>
-    <li>We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</li>
-</ul>
+        <h3>7. སྐྱོང་བའི་ཁྲིམས་ལུགས་དང་ ཁྲིམས་དབང་ཁྱབ་ཁོངས</h3>
+        <p>ཁྲིམས་ཡིག་འདི་ ཇ་པཱན་གྱི་ཁྲིམས་ལུགས་ཀྱིས་སྐྱོང་ཨིན་ (ལག་ལེན་པ་སྡོད་སའི་རྒྱལ་ཁབ་ཀྱི་ངེས་པར་བརྩི་དགོ་པའི་ཉོ་སྤྱོད་པ་སྲུང་སྐྱོབ་གཏན་ཚིགས་ལུ་གནོད་སྐྱོན་མེད་པར)། གློག་རིམ་ཚུ་དང་འབྲེལ་བའི་རྩོད་རྙོག་གང་རུང་གི་དོན་ལུ་ རིམ་པ་དང་པོར་ ཏོག་ཡོ་རྫོང་ཁག་ཁྲིམས་ཁང་ (Tokyo District Court) ལུ་སྒེར་དབང་ཁྲིམས་དབང་ཡོདཔ་ཨིན།</p>
 
-<h3>3. Prohibited Conduct</h3>
-<p>When using the Apps, users must not engage in any of the following activities:</p>
-<ul>
-    <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
-    <li>Misusing an App's camera, microphone, or AI features (including MediaPipe) to create or generate inappropriate or harmful content, or content that infringes the rights of others, including privacy rights and rights of publicity.</li>
-    <li>Accessing our servers or networks, or third-party advertising or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
-    <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
-</ul>
+        <h3>8. ལག་བསྟར་འགོ་འཛིན་པའི་བརྡ་དོན་དང་ འབྲེལ་བ་ དེ་ལས་འབྲེལ་ཡོད་སྲིད་བྱུས་ཚུ</h3>
+        <div class="info-box">
+            <p><strong>ལག་བསྟར་འགོ་འཛིན་པ་ / ཚོང་མཁན:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>འབྲེལ་བ་འཐབ་སའི་གློག་འཕྲིན:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>ཁྱབ་ཁོངས་གློག་རིམ་དང་ ཁྲིམས་མཐུན་གསལ་སྟོན:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">ཁྲིམས་ལུགས་དྲ་སྒོ་</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">ཇ་པཱན་གྱི་དམིགས་བསལ་ཚོང་འབྲེལ་ཁྲིམས་ལུགས་</a>)</p>
+            <p><strong>སྒེར་གསང་སྲིད་བྱུས:</strong> <a href="https://mizotan.github.io/privacypolicy/dz_privacy.html">སྒེར་གསང་སྲིད་བྱུས་ (རྫོང་ཁ་)</a> / <a href="https://mizotan.github.io/privacypolicy/">སྐད་ཡིག་ཆ་མཉམ་</a></p>
+        </div>
+        <p class="meta-date">གཞི་བཙུགས་ཚེས་གྲངས: 2026 ཟླ་ 10 ཚེས་ 16 / མཐའ་མའི་དུས་མཐུན་དང་ནུས་ཐོན་ཚེས་གྲངས: 2026 ཟླ་ 12 ཚེས་ 14</p>
+        <hr>
+        <h2>TERMS OF SERVICE (English)</h2>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by these Terms, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-<h3>4. Disclaimer and Limitation of Liability</h3>
-<ul>
-    <li>The Apps are provided "AS IS" and "AS AVAILABLE" solely for entertainment purposes, including simulated effects and experiences. We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</li>
-    <li>We shall not be liable for any direct, indirect, incidental, consequential, or special damages or losses arising from the use of, or inability to use, the Apps, including but not limited to data loss, device malfunctions, or emotional distress.</li>
-</ul>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>These Terms apply to all users of the Apps. The <a href="ja_terms.html">Japanese version of these Terms</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
 
-<h3>5. In-App Purchases (Where Applicable)</h3>
-<ul>
-    <li>Unless explicitly stated otherwise, in-app purchases offered within an App (such as ad removal or additional feature unlocks) are one-time, non-consumable purchases and do not involve recurring subscriptions or automatic renewals.</li>
-    <li>All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
-    <li>If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
-    <li>Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
-  </ul>
+        <h3>2. License and Intellectual Property Rights</h3>
+        <p>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps (including designs, text, graphics, and source code) belong to us. We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</p>
 
-<h3>6. Changes to These Terms</h3>
-<ul>
-    <li>We may amend these Terms as necessary. Any amended Terms will take effect when posted or on the effective date specified by us.</li>
-</ul>
+        <h3>3. Prohibited Conduct</h3>
+        <p>When using the Apps, users must not engage in any of the following activities:</p>
+        <ul>
+            <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
+            <li>Misusing an App's camera, microphone, AI features (including MediaPipe), or user-to-user communication/sharing features to create, generate, transmit, or share inappropriate or harmful content or content that infringes the rights of others (including privacy rights and rights of publicity), or engaging in harassment or unauthorized transmission of personal or confidential information.</li>
+            <li>Accessing our servers or networks, or third-party advertising, billing, or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
+            <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
+        </ul>
 
-<h3>7. Governing Law and Jurisdiction</h3>
-<ul>
-    <li>These Terms are governed by the laws of Japan. The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</li>
-</ul>
+        <h3>4. Disclaimer and Limitation of Liability</h3>
+        <p>The Apps are provided "AS IS" and "AS AVAILABLE" for entertainment and visual/simulated experiences (even where an App may be used as a desk clock or auxiliary tool, we do not warrant accuracy, continuous availability, or fitness for commercial or mission-critical use). We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</p>
+        <p>We shall not be liable for any damages or losses arising from the use of, or inability to use, the Apps—including but not limited to data loss, device malfunctions, emotional distress, or disputes between users arising through user-to-user communication or sharing features—except in cases of our willful misconduct or gross negligence, or where liability cannot be excluded under the Consumer Contract Act of Japan or other applicable mandatory consumer protection laws. Where we are held liable (excluding willful misconduct or gross negligence), our aggregate liability shall be capped at the most recent in-app purchase amount paid by the user for the relevant App.</p>
 
-<h3>8. Contact</h3>
-<p>If you have any questions or inquiries, please contact us at bonsai.project.2026@gmail.com.</p>
+        <h3>5. In-App Purchases and Rewarded Features (Where Applicable)</h3>
+        <ul>
+            <li><strong>One-Time Purchases Only:</strong> All in-app purchases offered within an App (such as ad removal or additional feature unlocks) are strictly one-time, non-consumable purchases. We do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style paid mechanics.</li>
+            <li><strong>Payment Processing and Pending Purchases:</strong> All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
+            <li><strong>Restoring Purchases:</strong> If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
+            <li><strong>Scope of License:</strong> Purchased rights are valid only on the platform where purchased (Google Play) and within the specific App; they cannot be transferred to other operating systems or platforms. We do not guarantee perpetual availability in the event of OS specification changes or discontinuation of the App.</li>
+            <li><strong>Refunds and Cancellations:</strong> Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
+            <li><strong>Temporary Unlocks via Rewarded Ads:</strong> Temporary feature unlocks granted by watching rewarded video ads are time-limited benefits and are separate from permanent unlocks granted by one-time in-app purchases.</li>
+        </ul>
 
-<p>Last Updated / Effective Date: December 7, 2026</p>
-</div>
+        <h3>6. Changes to These Terms</h3>
+        <p>We may amend these Terms as necessary. If we make material changes, we will notify users in advance through the App or our website. Any amended Terms will take effect when posted or on the effective date specified by us.</p>
+
+        <h3>7. Governing Law and Jurisdiction</h3>
+        <p>These Terms are governed by the laws of Japan (without prejudice to mandatory consumer protection laws applicable in the user's jurisdiction of residence). The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</p>
+
+        <h3>8. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Privacy Policy:</strong> <a href="https://mizotan.github.io/privacypolicy/dz_privacy.html">Privacy Policy (English)</a> / <a href="https://mizotan.github.io/privacypolicy/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
+    </div>
+
 </div>
 </body>
 </html>

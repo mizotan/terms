@@ -5,153 +5,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TÉARMAÍ SEIRBHÍSE (Gaeilge/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        .policy a,
-        .policy a:visited,
-        .policy a:hover,
-        .policy a:active { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-<div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
-<div class="policy">
-    <h2>TÉARMAÍ SEIRBHÍSE (Gaeilge)</h2>
-    <p>Bunaíonn Bonsai Project / 盆栽企画 ("sinn," "muid," nó "ár") na Téarmaí Seirbhíse seo ("Téarmaí") a rialaíonn úsáid gach feidhmchlár fón cliste ("Aipeanna") atá forbartha agus curtha ar fáil againn. (Le haghaidh liosta sonrach de na hAipeanna a chlúdaítear leis na Téarmaí seo, féach le do thoil ar an <a href="index.html">leathanach baile</a>).</p>
-    
-    <h3>1. Infheidhmeacht agus Teanga Rialaithe</h3>
-    <ul>
-        <li>Baineann na Téarmaí seo le gach úsáideoir de na hAipeanna.</li>
-        <li>Is í an leagan Seapáinise de na Téarmaí seo an leagan údarásach. Má bhíonn aon neamhréireacht nó difríocht i léirmhíniú idir an leagan Seapáinise agus aon leagan aistrithe, beidh an lámh in uachtar ag an leagan Seapáinise i ngach gné.</li>
-    </ul>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_terms.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
+    <div class="policy">
+        <h2>TÉARMAÍ SEIRBHÍSE (Gaeilge)</h2>
+        <p>Bunaíonn Bonsai Project / 盆栽企画 (“sinn”, “muid” nó “ár”) na Téarmaí Seirbhíse seo (“Téarmaí”) a rialaíonn úsáid ár bhfeidhmchlár fhóin chliste le fógraí agus ceannacháin in-aip (“Feidhmchláir”). Chun liosta sonrach na bhFeidhmchlár a chumhdaítear faoi na Téarmaí seo a fheiceáil, féach ar ár <a href="https://mizotan.github.io/bonsaiproject/legal.html">Tairseach Dhlíthiúil</a>.</p>
 
-    <h3>2. Ceadúnas agus Cearta Maoine Intleachtúla</h3>
-    <ul>
-        <li>Is linne gach cóipcheart agus ceart maoine intleachtúla eile sna hAipeanna agus i ngach ábhar laistigh de na hAipeanna, lena n-áirítear dearaí, téacs, grafaicí, agus cód foinse.</li>
-        <li>Deonaímid ceadúnas neamheisiatach, neamh-inaistrithe d'úsáideoirí chun na hAipeanna a íoslódáil agus a úsáid chun críocha pearsanta, neamhthráchtála amháin.</li>
-    </ul>
-    
-    <h3>3. Iompar Toirmiscthe</h3>
-    <p>Agus na hAipeanna á n-úsáid acu, ní ghlacfaidh úsáideoirí páirt in aon cheann de na gníomhaíochtaí seo a leanas:</p>
-    <ul>
-        <li>Cóipeáil, modhnú, oiriúnú, díchódú, díchóimeáil, nó innealtóireacht droim ar ais a dhéanamh ar iomlán nó aon chuid d'Aip.</li>
-        <li>Mí-úsáid a bhaint as ceamara, micreafón, nó gnéithe intleachta saorga d'Aip (lena n-áirítear MediaPipe) chun ábhar míchuí nó díobhálach a chruthú nó a ghiniúint, nó ábhar a sháraíonn cearta daoine eile, lena n-áirítear cearta príobháideachta agus cearta poiblíochta.</li>
-        <li>Rochtain a fháil ar ár bhfreastalaithe nó líonraí, nó SDKanna fógraíochta nó anailísíochta tríú páirtí laistigh d'Aip, gan údarú, nó cur isteach ar a n-oibriú.</li>
-        <li>Dul i mbun aon iompar eile a sháraíonn dlíthe nó rialacháin is infheidhme, ord poiblí agus moráltacht, nó rialacha ardáin ar nós Google Play.</li>
-    </ul>
-    
-    <h3>4. Séanadh agus Teorainn Dliteanais</h3>
-    <ul>
-        <li>Soláthraítear na hAipeanna "MAR ATÁ" (AS IS) agus "MAR A BHFUIL SIAD AR FÁIL" (AS AVAILABLE) chun críocha siamsaíochta amháin, lena n-áirítear éifeachtaí agus eispéiris insamhlaithe. Ní dhéanaimid aon bharántas de chineál ar bith, sainráite nó intuigthe, maidir le cruinneas, iomláine, iontaofacht, nó oiriúnacht na nAipeanna d'aon chuspóir ar leith.</li>
-        <li>Ní bheimid faoi dhliteanas as aon damáiste nó caillteanas díreach, indíreach, teagmhasach, iarmhartach, nó speisialta a éiríonn as úsáid, nó neamhábaltacht úsáid a bhaint as, na hAipeanna, lena n-áirítear, ach gan a bheith teoranta do, caillteanas sonraí, mífheidhmeanna gléis, nó anacair mhothúchánach.</li>
-    </ul>
-    
-    <h3>5. Ceannacháin In-Aip (I gcás inarb infheidhme)</h3>
-    <ul>
-    <li>Mura luaitear a mhalairt go sainráite, is ceannacháin aonuaire neamh-inchaite iad ceannacháin in-aip a thairgtear laistigh d'Aip (amhail fógraí a bhaint nó gnéithe breise a dhíghlasáil) agus ní bhíonn síntiúis athfhillteacha ná athnuachaintí uathoibríocha i gceist.</li>
-    <li>Próiseáiltear gach íocaíocht trí chóras íocaíochta an ardáin ábhartha, amhail Google Play. Nuair a úsáidtear modh íocaíochta a théann i staid feithimh (Pending), ní dheonaítear an ceadúnas ná an stádas gan fhógraí go dtí go mbíonn deimhniú íocaíochta agus admháil ceannaigh curtha i gcrích ar an ardán.</li>
-    <li>Má athshuiteálann tú an Aip nó má athraíonn tú gléasanna, is féidir leat do chearta ceannaithe a athchóiriú trí shíniú isteach leis an gcuntas ardáin céanna (m.sh. cuntas Google) a úsáideadh don cheannach agus an Aip a sheoladh ar líne nó úsáid a bhaint as an ngné "Restore Purchase".</li>
-    <li>Ach amháin nuair a cheanglaítear sin le rialacha ardáin nó le dlí is infheidhme, ní ghlacfar le haisíocaíochtaí, tuairisceáin ná malartuithe ar cheannacháin chomhlánaithe. Má dhéantar ceannachán a aisíoc, a chealú nó a chúlghairm tríd an ardán, cúlghairfear an stádas gan fhógraí agus na gnéithe díghlasáilte ar fhíorú ar líne, agus fillfidh an Aip ar an leagan saor in aisce (le fógraí).</li>
-  </ul>
-    
-    <h3>6. Athruithe ar na Téarmaí Seo</h3>
-    <ul>
-        <li>Féadfaimid na Téarmaí seo a leasú de réir mar is gá. Tiocfaidh aon Téarmaí leasaithe i bhfeidhm nuair a phostálfar iad nó ar an dáta éifeachtach a shonróidh muid.</li>
-    </ul>
+        <h3>1. Infheidhmeacht agus an teanga rialaithe</h3>
+        <p>Tá feidhm ag na Téarmaí seo maidir le gach úsáideoir de na Feidhmchláir. Is í an <a href="ja_terms.html">leagan Seapáinise de na Téarmaí seo</a> an leagan oifigiúil agus ceangailteach. I gcás aon neamhréireachta nó difríochta léirmhínithe idir an leagan Seapáinise agus aon aistriúchán, beidh tús áite ag an leagan Seapáinise i ngach slí.</p>
 
-    <h3>7. Dlí Rialaithe agus Dlínse</h3>
-    <ul>
-        <li>Tá na Téarmaí seo á rialú ag dlíthe na Seapáine. Beidh dlínse eisiach ag Cúirt Dúiche Tóiceo mar an chúirt chéadchéime thar aon díospóidí a éiríonn maidir leis na hAipeanna.</li>
-    </ul>
+        <h3>2. Ceadúnas agus cearta maoine intleachtúla</h3>
+        <p>Is linne gach cóipcheart agus cearta maoine intleachtúla eile sna Feidhmchláir agus san ábhar go léir iontu (lena n-áirítear dearadh, téacs, grafaic agus cód foinseach). Deonaímid ceadúnas neamheisiach, neamh-inaistrithe d'úsáideoirí chun na Feidhmchláir a íoslódáil agus a úsáid chun críocha pearsanta, neamhthráchtála amháin.</p>
 
-    <h3>8. Teagmháil</h3>
-    <p>Má tá aon cheist nó fiosrúchán agat, déan teagmháil linn ag bonsai.project.2026@gmail.com.</p>
-    
-    <p>Nuashonrú Deiridh / Dáta Éifeachtach: 7 Nollaig 2026</p>
-</div>
+        <h3>3. Iompar toirmiscthe</h3>
+        <p>Agus na Feidhmchláir á n-úsáid acu, ní ceadmhach d'úsáideoirí aon cheann de na gníomhaíochtaí seo a leanas a dhéanamh:</p>
+        <ul>
+            <li>Cóipeáil, modhnú, oiriúnú, dí-thiomsú, díchóimeáil nó innealtóireacht aisiompaithe a dhéanamh ar an bhFeidhmchlár ina iomláine nó i bpáirt.</li>
+            <li>Mí-úsáid a bhaint as an gceamara, as an micreafón, as gnéithe AI (lena n-áirítear MediaPipe) nó as gnéithe cumarsáide/comhroinnte idir úsáideoirí chun ábhar míchuí, díobhálach nó ábhar a sháraíonn cearta daoine eile (lena n-áirítear príobháideachas agus cearta íomhá) a chruthú, a tharchur nó a roinnt, nó chun ciapadh a dhéanamh nó faisnéis phearsanta nó rúnda a sheoladh gan údarú.</li>
+            <li>Rochtain neamhúdaraithe a fháil ar ár bhfreastalaithe nó líonraí, nó ar SDKanna fógraíochta, billeála nó anailísíochta tríú páirtí a úsáidtear san Fheidhmchlár, nó cur isteach ar a n-oibriú.</li>
+            <li>Aon iompar eile a sháraíonn dlíthe is infheidhme, ord poiblí agus moráltacht, nó polasaithe ardán ar nós Google Play.</li>
+        </ul>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>4. Séanadh agus teorannú dliteanais</h3>
+        <p>Soláthraítear na Feidhmchláir “MAR ATÁ” (“AS IS”) agus “DE RÉIR MAR ATÁ AR FÁIL” (“AS AVAILABLE”) chun críocha siamsaíochta agus amhairc/insamhalta (fiú nuair a úsáidtear Feidhmchlár mar chlog deisce nó uirlis chúnta, ní ráthaímid cruinneas, infhaighteacht leanúnach ná oiriúnacht d'úsáid tráchtála nó ríthábhachtach). Ní thugaimid aon bharántais sainráite ná intuigthe maidir le cruinneas, iomláine, iontaofacht ná oiriúnacht chun críche áirithe.</p>
+        <p>Níl aon dliteanas orainn as damáistí nó caillteanais a eascraíonn as úsáid nó neamhábaltacht na Feidhmchláir a úsáid — lena n-áirítear caillteanas sonraí, mífheidhmeanna gléis, anacair mhothúchánach nó díospóidí idir úsáideoirí trí ghnéithe cumarsáide nó comhroinnte — ach amháin i gcás mí-iompair thoiliúil nó mórfhaillí ar ár dtaobh, nó i gcás nach féidir dliteanas a eisiamh faoi Acht Conarthaí Tomhaltóirí na Seapáine nó faoi dhlíthe éigeantacha cosanta tomhaltóirí eile. Nuair a bheidh dliteanas orainn (seachas mí-iompar toiliúil nó mórfhaillí), beidh ár ndliteanas iomlán teoranta do mhéid an cheannacháin in-aip is déanaí a d'íoc an t-úsáideoir don Fheidhmchlár ábhartha.</p>
 
-<div class="policy">
-    <h2>TERMS OF SERVICE (English)</h2>
-<p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of all smartphone applications ("Apps") developed and provided by us. For a specific list of the Apps covered by these Terms, please refer to the <a href="index.html">home terms page</a>.</p>
+        <h3>5. Ceannacháin in-aip agus gnéithe luaíochta (nuair is infheidhme)</h3>
+        <ul>
+            <li><strong>Ceannacháin aonuaire amháin:</strong> Is ceannacháin aonuaire, neamh-inchaite amháin iad na ceannacháin in-aip go léir (amhail fógraí a bhaint nó gnéithe breise a dhíghlasáil). Ní thairgimid síntiúis athfhillteacha, athnuachaintí uathoibríocha ná meicníochtaí íoctha randamacha de chineál gacha.</li>
+            <li><strong>Próiseáil íocaíochta agus ceannacháin ar feitheamh (Pending):</strong> Próiseáiltear gach íocaíocht trí chóras íocaíochta an ardáin chuí, amhail Google Play. I gcás modhanna íocaíochta a théann isteach i staid ar feitheamh (m.sh. íocaíocht siopa nó iompróra), ní dheonaítear an ceadúnas agus an stádas gan fógraí ach amháin tar éis deimhniú íocaíochta agus aitheantas ceannaigh a bheith críochnaithe ar an ardán.</li>
+            <li><strong>Ceannacháin a athbhunú:</strong> Má athshuiteálann tú an Feidhmchlár nó má athraíonn tú gléas, is féidir leat cearta ceannaithe a athbhunú trí shíniú isteach leis an gcuntas ardáin céanna (m.sh. cuntas Google) a úsáideadh don cheannachán agus an Feidhmchlár a sheoladh ar líne nó an ghné “Athbhunaigh Ceannachán (Restore Purchase)” a úsáid.</li>
+            <li><strong>Raon feidhme an cheadúnais:</strong> Níl cearta ceannaithe bailí ach ar an ardán inar ceannaíodh iad (Google Play) agus laistigh den Fheidhmchlár sonrach; ní féidir iad a aistriú chuig córais oibriúcháin ná ardáin eile. Ní ráthaímid infhaighteacht shíoraí i gcás athruithe ar shonraíochtaí OS nó scor den Fheidhmchlár.</li>
+            <li><strong>Aisíocaíochtaí agus cealuithe:</strong> Ach amháin nuair a cheanglaítear le rialacha an ardáin nó leis an dlí é, ní ghlactar le haisíocaíochtaí, éilimh ná malartuithe do cheannacháin chríochnaithe. Má dhéantar ceannachán a aisíoc, a chealú nó a chúlghairm tríd an ardán, déanfar an stádas gan fógraí agus na gnéithe díghlasáilte a chúlghairm le linn fíoraithe ar líne agus fillfidh an Feidhmchlár ar an leagan saor in aisce (le fógraí).</li>
+            <li><strong>Díghlasálacha sealadacha trí fhógraí luaíochta:</strong> Is sochair ama-theoranta iad díghlasálacha sealadacha gnéithe a thuilltear trí bhreathnú ar fhógraí físe luaíochta agus tá siad ar leithligh ó dhíghlasálacha buana a fhaightear trí cheannacháin aonuaire in-aip.</li>
+        </ul>
 
-<h3>1. Applicability and Governing Language</h3>
-<ul>
-    <li>These Terms apply to all users of the Apps.</li>
-    <li>The Japanese version of these Terms is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</li>
-</ul>
+        <h3>6. Athruithe ar na Téarmaí seo</h3>
+        <p>Féadfaimid na Téarmaí seo a athrú de réir mar is gá. Maidir le hathruithe ábhartha, cuirfimid úsáideoirí ar an eolas roimh ré tríd an bhFeidhmchlár nó ár suíomh gréasáin. Tagann na Téarmaí athraithe i bhfeidhm ar fhoilsiú nó ar an dáta a shonraímid.</p>
 
-<h3>2. License and Intellectual Property Rights</h3>
-<ul>
-    <li>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps, including designs, text, graphics, and source code, belong to us.</li>
-    <li>We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</li>
-</ul>
+        <h3>7. An dlí rialaithe agus dlínse</h3>
+        <p>Tá na Téarmaí seo faoi rialú ag dlí na Seapáine (gan dochar do fhorálacha éigeantacha cosanta tomhaltóirí i dtír chónaithe an úsáideora). Beidh dlínse eisiach sa chéad chéim ag Cúirt Dúiche Tóiceo (Tokyo District Court) ar aon díospóidí a bhaineann leis na Feidhmchláir.</p>
 
-<h3>3. Prohibited Conduct</h3>
-<p>When using the Apps, users must not engage in any of the following activities:</p>
-<ul>
-    <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
-    <li>Misusing an App's camera, microphone, or AI features (including MediaPipe) to create or generate inappropriate or harmful content, or content that infringes the rights of others, including privacy rights and rights of publicity.</li>
-    <li>Accessing our servers or networks, or third-party advertising or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
-    <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
-</ul>
+        <h3>8. Faisnéis oibreora, teagmháil agus polasaithe gaolmhara</h3>
+        <div class="info-box">
+            <p><strong>Oibreoir / Díoltóir:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Ríomhphost teagmhála:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Feidhmchláir chumhdaithe &amp; nochtaí reachtúla:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Tairseach Dhlíthiúil</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Acht na Seapáine um Idirbhearta Tráchtála Sonraithe</a>)</p>
+            <p><strong>Polasaí Príobháideachais:</strong> <a href="https://mizotan.github.io/privacypolicy/ga_privacy.html">Polasaí Príobháideachais (Gaeilge)</a> / <a href="https://mizotan.github.io/privacypolicy/">Gach teanga</a></p>
+        </div>
+        <p class="meta-date">Bunaithe: 16 Deireadh Fómhair 2026 / Nuashonraithe go deireanach agus i bhfeidhm: 14 Nollaig 2026</p>
+        <hr>
+        <h2>TERMS OF SERVICE (English)</h2>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by these Terms, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-<h3>4. Disclaimer and Limitation of Liability</h3>
-<ul>
-    <li>The Apps are provided "AS IS" and "AS AVAILABLE" solely for entertainment purposes, including simulated effects and experiences. We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</li>
-    <li>We shall not be liable for any direct, indirect, incidental, consequential, or special damages or losses arising from the use of, or inability to use, the Apps, including but not limited to data loss, device malfunctions, or emotional distress.</li>
-</ul>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>These Terms apply to all users of the Apps. The <a href="ja_terms.html">Japanese version of these Terms</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
 
-<h3>5. In-App Purchases (Where Applicable)</h3>
-<ul>
-    <li>Unless explicitly stated otherwise, in-app purchases offered within an App (such as ad removal or additional feature unlocks) are one-time, non-consumable purchases and do not involve recurring subscriptions or automatic renewals.</li>
-    <li>All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
-    <li>If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
-    <li>Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
-  </ul>
+        <h3>2. License and Intellectual Property Rights</h3>
+        <p>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps (including designs, text, graphics, and source code) belong to us. We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</p>
 
-<h3>6. Changes to These Terms</h3>
-<ul>
-    <li>We may amend these Terms as necessary. Any amended Terms will take effect when posted or on the effective date specified by us.</li>
-</ul>
+        <h3>3. Prohibited Conduct</h3>
+        <p>When using the Apps, users must not engage in any of the following activities:</p>
+        <ul>
+            <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
+            <li>Misusing an App's camera, microphone, AI features (including MediaPipe), or user-to-user communication/sharing features to create, generate, transmit, or share inappropriate or harmful content or content that infringes the rights of others (including privacy rights and rights of publicity), or engaging in harassment or unauthorized transmission of personal or confidential information.</li>
+            <li>Accessing our servers or networks, or third-party advertising, billing, or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
+            <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
+        </ul>
 
-<h3>7. Governing Law and Jurisdiction</h3>
-<ul>
-    <li>These Terms are governed by the laws of Japan. The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</li>
-</ul>
+        <h3>4. Disclaimer and Limitation of Liability</h3>
+        <p>The Apps are provided "AS IS" and "AS AVAILABLE" for entertainment and visual/simulated experiences (even where an App may be used as a desk clock or auxiliary tool, we do not warrant accuracy, continuous availability, or fitness for commercial or mission-critical use). We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</p>
+        <p>We shall not be liable for any damages or losses arising from the use of, or inability to use, the Apps—including but not limited to data loss, device malfunctions, emotional distress, or disputes between users arising through user-to-user communication or sharing features—except in cases of our willful misconduct or gross negligence, or where liability cannot be excluded under the Consumer Contract Act of Japan or other applicable mandatory consumer protection laws. Where we are held liable (excluding willful misconduct or gross negligence), our aggregate liability shall be capped at the most recent in-app purchase amount paid by the user for the relevant App.</p>
 
-<h3>8. Contact</h3>
-<p>If you have any questions or inquiries, please contact us at bonsai.project.2026@gmail.com.</p>
+        <h3>5. In-App Purchases and Rewarded Features (Where Applicable)</h3>
+        <ul>
+            <li><strong>One-Time Purchases Only:</strong> All in-app purchases offered within an App (such as ad removal or additional feature unlocks) are strictly one-time, non-consumable purchases. We do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style paid mechanics.</li>
+            <li><strong>Payment Processing and Pending Purchases:</strong> All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
+            <li><strong>Restoring Purchases:</strong> If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
+            <li><strong>Scope of License:</strong> Purchased rights are valid only on the platform where purchased (Google Play) and within the specific App; they cannot be transferred to other operating systems or platforms. We do not guarantee perpetual availability in the event of OS specification changes or discontinuation of the App.</li>
+            <li><strong>Refunds and Cancellations:</strong> Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
+            <li><strong>Temporary Unlocks via Rewarded Ads:</strong> Temporary feature unlocks granted by watching rewarded video ads are time-limited benefits and are separate from permanent unlocks granted by one-time in-app purchases.</li>
+        </ul>
 
-<p>Last Updated / Effective Date: December 7, 2026</p>
-</div>
+        <h3>6. Changes to These Terms</h3>
+        <p>We may amend these Terms as necessary. If we make material changes, we will notify users in advance through the App or our website. Any amended Terms will take effect when posted or on the effective date specified by us.</p>
+
+        <h3>7. Governing Law and Jurisdiction</h3>
+        <p>These Terms are governed by the laws of Japan (without prejudice to mandatory consumer protection laws applicable in the user's jurisdiction of residence). The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</p>
+
+        <h3>8. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Privacy Policy:</strong> <a href="https://mizotan.github.io/privacypolicy/ga_privacy.html">Privacy Policy (English)</a> / <a href="https://mizotan.github.io/privacypolicy/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
+    </div>
+
 </div>
 </body>
 </html>

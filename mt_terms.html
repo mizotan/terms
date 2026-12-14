@@ -5,153 +5,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TERMINI TA' SERVIZZ (Malti/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        .policy a,
-        .policy a:visited,
-        .policy a:hover,
-        .policy a:active { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-<div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
-<div class="policy">
-    <h2>TERMINI TA' SERVIZZ (Malti)</h2>
-    <p>Bonsai Project / 盆栽企画 ("aħna," "lilna," jew "tagħna") jistabbilixxi dawn it-Termini ta' Servizz ("Termini") li jirregolaw l-użu tal-applikazzjonijiet kollha għall-ismartphones ("Apps") żviluppati u pprovduti minna. (Għal lista speċifika tal-Apps koperti minn dawn it-Termini, jekk jogħġbok irreferi għall-<a href="index.html">paġna ewlenija</a>).</p>
-    
-    <h3>1. Applikabbiltà u Lingwa Governattiva</h3>
-    <ul>
-        <li>Dawn it-Termini japplikaw għall-utenti kollha tal-Apps.</li>
-        <li>Il-verżjoni Ġappuniża ta' dawn it-Termini hija l-verżjoni uffiċjali. Jekk ikun hemm xi inkonsistenza jew differenza fl-interpretazzjoni bejn il-verżjoni Ġappuniża u kwalunkwe verżjoni tradotta, il-verżjoni Ġappuniża għandha tipprevali f'kull aspett.</li>
-    </ul>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_terms.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
+    <div class="policy">
+        <h2>TERMINI TA' SERVIZZ (Malti)</h2>
+        <p>Bonsai Project / 盆栽企画 (“aħna”, “lilna” jew “tagħna”) tistabbilixxi dawn it-Termini ta' Servizz (“Termini”) li jirregolaw l-użu tal-applikazzjonijiet tagħna tal-ismartphone b'reklami u xiri fl-app (“Applikazzjonijiet”). Għal-lista speċifika tal-Applikazzjonijiet koperti minn dawn it-Termini, jekk jogħġbok ara l-<a href="https://mizotan.github.io/bonsaiproject/legal.html">Portal Legali</a> tagħna.</p>
 
-    <h3>2. Liċenzja u Drittijiet tal-Proprjetà Intellettwali</h3>
-    <ul>
-        <li>Id-drittijiet kollha tal-awtur u drittijiet oħra tal-proprjetà intellettwali fl-Apps u fil-kontenut kollu fl-Apps, inklużi d-disinji, it-test, il-grafika u l-kodiċi sors, jappartjenu lilna.</li>
-        <li>Aħna nagħtu lill-utenti liċenzja mhux esklussiva, mhux trasferibbli biex iniżżlu u jużaw l-Apps biss għal skopijiet personali, mhux kummerċjali.</li>
-    </ul>
-    
-    <h3>3. Kondotta Pprojbita</h3>
-    <p>Meta jużaw l-Apps, l-utenti m'għandhomx jidħlu fi kwalunkwe mill-attivitajiet li ġejjin:</p>
-    <ul>
-        <li>Jikkupjaw, jimmodifikaw, jadattaw, jiddekompilaw, jiżżarmaw, jew jagħmlu reverse engineering tal-App kollha jew kwalunkwe parti minnha.</li>
-        <li>Jużaw ħażin il-kamera, il-mikrofonu, jew il-karatteristiċi tal-intelliġenza artifiċjali (inkluż MediaPipe) biex joħolqu jew jiġġeneraw kontenut mhux xieraq jew ta' ħsara, jew kontenut li jikser id-drittijiet ta' oħrajn, inklużi d-drittijiet tal-privatezza u d-drittijiet tal-pubbliċità.</li>
-        <li>Jaċċessaw is-servers jew in-netwerks tagħna, jew SDKs ta' partijiet terzi għar-reklamar jew l-analitika fl-App, mingħajr awtorizzazzjoni, jew jinterferixxu mal-operat tagħhom.</li>
-        <li>Jidħlu fi kwalunkwe kondotta oħra li tikser il-liġijiet jew ir-regolamenti applikabbli, l-ordni pubbliku u l-morali, jew ir-regoli ta' pjattaformi bħal Google Play.</li>
-    </ul>
-    
-    <h3>4. Ċaħda ta' Responsabbiltà u Limitazzjoni ta' Responsabbiltà</h3>
-    <ul>
-        <li>L-Apps huma pprovduti "KIF INHUMA" (AS IS) u "KIF DISPONIBBLI" (AS AVAILABLE) biss għal skopijiet ta' divertiment, inklużi effetti u esperjenzi simulati. Aħna ma nagħmlu l-ebda garanzija ta' kwalunkwe tip, espressa jew impliċita, rigward l-eżattezza, il-kompletezza, l-affidabbiltà, jew l-idoneità tal-Apps għal kwalunkwe skop partikolari.</li>
-        <li>Aħna m'għandniex inkunu responsabbli għal kwalunkwe ħsara jew telf dirett, indirett, inċidentali, konsegwenzjali, jew speċjali li jirriżulta mill-użu ta', jew inabbiltà li jintużaw, l-Apps, inkluż iżda mhux limitat għal telf ta' dejta, ħsarat fl-apparat, jew dwejjaq emozzjonali.</li>
-    </ul>
-    
-    <h3>5. Xiri fl-App (Fejn Applikabbli)</h3>
-    <ul>
-    <li>Sakemm ma jkunx iddikjarat espressament mod ieħor, ix-xiri fl-app offrut f'App (bħat-tneħħija tar-reklami jew il-ftuħ ta' karatteristiċi addizzjonali) huwa xiri ta' darba li ma jintemmx u ma jinvolvix abbonamenti rikorrenti jew tiġdid awtomatiku.</li>
-    <li>Il-ħlasijiet kollha jiġu pproċessati permezz tas-sistema tal-ħlas tal-pjattaforma rilevanti, bħal Google Play. Meta jintuża metodu ta' ħlas li jidħol fi stat pendenti (Pending), il-liċenzja u l-istatus mingħajr reklami jingħataw biss wara li l-konferma tal-ħlas u r-rikonoxximent tax-xiri jitlestew fuq il-pjattaforma.</li>
-    <li>Jekk terġa' tinstalla l-App jew tibdel it-tagħmir, tista' tirrestawra d-drittijiet mixtrija tiegħek billi tidħol bl-istess kont tal-pjattaforma (eż. kont Google) użat għax-xiri u tiftaħ l-App online jew tuża l-karatteristika "Restore Purchase" fl-app.</li>
-    <li>Ħlief fejn meħtieġ mir-regoli tal-pjattaforma jew mil-liġi applikabbli, rifużjonijiet, ritorni jew skambji għal xiri komplut ma jiġux aċċettati. Jekk xiri jiġi rimborżat, ikkanċellat jew revokat permezz tal-pjattaforma, l-istatus mingħajr reklami u l-karatteristiċi miftuħa jiġu revokati mal-verifika online, u l-App terġa' lura għall-verżjoni b'xejn (bir-reklami).</li>
-  </ul>
-    
-    <h3>6. Bidliet f'dawn it-Termini</h3>
-    <ul>
-        <li>Aħna nistgħu nemendaw dawn it-Termini kif meħtieġ. Kwalunkwe Termini emendati se jidħlu fis-seħħ meta jiġu ppubblikati jew fid-data effettiva speċifikata minna.</li>
-    </ul>
+        <h3>1. Applikabbiltà u lingwa prevalenti</h3>
+        <p>Dawn it-Termini japplikaw għall-utenti kollha tal-Applikazzjonijiet. Il-<a href="ja_terms.html">verżjoni Ġappuniża ta' dawn it-Termini</a> hija l-verżjoni uffiċjali u vinkolanti. F'każ ta' xi diskrepanza jew differenza fl-interpretazzjoni bejn il-verżjoni Ġappuniża u kwalunkwe traduzzjoni, il-verżjoni Ġappuniża tipprevali f'kull aspett.</p>
 
-    <h3>7. Liġi Governattiva u Ġuriżdizzjoni</h3>
-    <ul>
-        <li>Dawn it-Termini huma rregolati mil-liġijiet tal-Ġappun. Il-Qorti Distrettwali ta' Tokyo għandha ġuriżdizzjoni esklussiva bħala l-qorti tal-ewwel istanza fuq kwalunkwe tilwima li tqum b'rabta mal-Apps.</li>
-    </ul>
+        <h3>2. Liċenzja u drittijiet tal-proprjetà intellettwali</h3>
+        <p>Id-drittijiet kollha tal-awtur u drittijiet oħra tal-proprjetà intellettwali fl-Applikazzjonijiet u l-kontenut kollu fihom (inklużi d-disinn, it-test, il-grafika u l-kodiċi sors) huma tagħna. Aħna nagħtu lill-utenti liċenzja mhux esklussiva u mhux trasferibbli biex iniżżlu u jużaw l-Applikazzjonijiet għal skopijiet personali u mhux kummerċjali biss.</p>
 
-    <h3>8. Kuntatt</h3>
-    <p>Jekk għandek xi mistoqsijiet jew inkjesti, jekk jogħġbok ikkuntattjana fuq bonsai.project.2026@gmail.com.</p>
-    
-    <p>L-7 ta' Diċembru 2026</p>
-</div>
+        <h3>3. Imġiba pprojbita</h3>
+        <p>Meta jużaw l-Applikazzjonijiet, l-utenti m'għandhomx iwettqu xi waħda mill-attivitajiet li ġejjin:</p>
+        <ul>
+            <li>Jikkupjaw, jimmodifikaw, jadattaw, jiddekompilaw, iżarmaw jew jagħmlu reverse engineering tal-Applikazzjoni kollha jew parti minnha.</li>
+            <li>Jabbużaw mill-kamera, il-mikrofonu, il-karatteristiċi tal-IA (inkluż MediaPipe) jew il-funzjonijiet ta' komunikazzjoni/qsim bejn l-utenti biex joħolqu, jittrażmettu jew jaqsmu kontenut mhux xieraq, ta' ħsara jew li jikser id-drittijiet ta' ħaddieħor (inklużi l-privatezza u d-drittijiet tal-immaġni), jew biex jiffastidjaw jew jibagħtu mingħajr awtorizzazzjoni informazzjoni personali jew kunfidenzjali.</li>
+            <li>Jaċċessaw mingħajr awtorizzazzjoni s-servers jew in-netwerks tagħna, jew SDKs ta' partijiet terzi għar-reklamar, il-ħlasijiet jew l-analitika użati fl-Applikazzjoni, jew ifixklu l-operat tagħhom.</li>
+            <li>Iwettqu kwalunkwe mġiba oħra li tikser il-liġijiet applikabbli, l-ordni pubbliku u l-moralità, jew ir-regoli ta' pjattaformi bħal Google Play.</li>
+        </ul>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>4. Ċaħda u limitazzjoni ta' responsabbiltà</h3>
+        <p>L-Applikazzjonijiet huma pprovduti “KIF INHUMA” (“AS IS”) u “SKONT ID-DISPONIBBILTÀ” (“AS AVAILABLE”) għal skopijiet ta' divertiment u viżwali/simulati (anki meta Applikazzjoni tintuża bħala arloġġ tal-mejda jew għodda awżiljarja, ma niggarantixxux preċiżjoni, disponibbiltà kontinwa jew idoneità għal użu kummerċjali jew kritiku). Ma nagħtu ebda garanzija espressa jew impliċita dwar il-preċiżjoni, il-kompletezza, l-affidabbiltà jew l-idoneità għal skop partikolari.</p>
+        <p>M'aħniex responsabbli għal danni jew telf li jirriżultaw mill-użu jew l-inkapaċità li jintużaw l-Applikazzjonijiet — inkluż telf ta' dejta, ħsarat fit-tagħmir, tbatija emozzjonali jew tilwim bejn l-utenti permezz ta' funzjonijiet ta' komunikazzjoni jew qsim — ħlief f'każ ta' kondotta ħażina intenzjonata jew negliġenza gravi min-naħa tagħna, jew fejn ir-responsabbiltà ma tistax tiġi eskluża taħt l-Att Ġappuniż dwar il-Kuntratti tal-Konsumatur jew liġijiet obbligatorji oħra tal-protezzjoni tal-konsumatur. Fejn inkunu responsabbli (ħlief kondotta ħażina intenzjonata jew negliġenza gravi), ir-responsabbiltà totali tagħna hija limitata għall-ammont tal-aħħar xiri fl-app imħallas mill-utent għall-Applikazzjoni rilevanti.</p>
 
-<div class="policy">
-    <h2>TERMS OF SERVICE (English)</h2>
-<p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of all smartphone applications ("Apps") developed and provided by us. For a specific list of the Apps covered by these Terms, please refer to the <a href="index.html">home terms page</a>.</p>
+        <h3>5. Xiri fl-app u karatteristiċi bi premju (fejn applikabbli)</h3>
+        <ul>
+            <li><strong>Xiri ta' darba biss:</strong> Ix-xiri kollu fl-app (bħat-tneħħija ta' reklami jew il-ftuħ ta' karatteristiċi addizzjonali) huwa esklussivament xiri ta' darba, mhux konsumabbli. Ma noffrux abbonamenti rikorrenti, tiġdid awtomatiku jew mekkaniżmi każwali bi ħlas tat-tip gacha.</li>
+            <li><strong>Ipproċessar tal-ħlasijiet u xiri pendenti (Pending):</strong> Il-ħlasijiet kollha jiġu pproċessati permezz tas-sistema ta' ħlas tal-pjattaforma rilevanti, bħal Google Play. Għal metodi ta' ħlas li jidħlu fi stat pendenti (eż. ħlas f'ħanut jew permezz tal-operatur), il-liċenzja u l-istatus mingħajr reklami jingħataw biss wara li jitlestew il-konferma tal-ħlas u r-rikonoxximent tax-xiri fuq il-pjattaforma.</li>
+            <li><strong>Restawr tax-xiri:</strong> Jekk tinstalla mill-ġdid l-Applikazzjoni jew tibdel it-tagħmir, tista' tirrestawra d-drittijiet mixtrija billi tidħol bl-istess kont tal-pjattaforma (eż. kont Google) użat għax-xiri u tiftaħ l-Applikazzjoni online jew tuża l-funzjoni “Irrestawra x-Xiri (Restore Purchase)”.</li>
+            <li><strong>Ambitu tal-liċenzja:</strong> Id-drittijiet mixtrija huma validi biss fuq il-pjattaforma fejn inxtraw (Google Play) u fi ħdan l-Applikazzjoni speċifika; ma jistgħux jiġu trasferiti lil sistemi operattivi jew pjattaformi oħra. Ma niggarantixxux disponibbiltà perpetwa f'każ ta' bidliet fl-ispeċifikazzjonijiet tas-sistema operattiva jew waqfien tal-Applikazzjoni.</li>
+            <li><strong>Rimborżi u kanċellazzjonijiet:</strong> Ħlief meta meħtieġ mir-regoli tal-pjattaforma jew mil-liġi, ma jiġux aċċettati rimborżi, ilmenti jew skambji għal xiri komplut. Jekk xiri jiġi rimborżat, ikkanċellat jew revokat permezz tal-pjattaforma, l-istatus mingħajr reklami u l-karatteristiċi miftuħa jiġu revokati waqt il-verifika online u l-Applikazzjoni terġa' lura għall-verżjoni b'xejn (b'reklami).</li>
+            <li><strong>Ftuħ temporanju permezz ta' reklami bi premju:</strong> Il-ftuħ temporanju ta' karatteristiċi miksub billi tara reklami bil-vidjo bi premju huwa benefiċċju b'ħin limitat u separat mill-ftuħ permanenti miksub b'xiri ta' darba fl-app.</li>
+        </ul>
 
-<h3>1. Applicability and Governing Language</h3>
-<ul>
-    <li>These Terms apply to all users of the Apps.</li>
-    <li>The Japanese version of these Terms is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</li>
-</ul>
+        <h3>6. Bidliet f'dawn it-Termini</h3>
+        <p>Nistgħu nibdlu dawn it-Termini kif meħtieġ. Għal bidliet materjali, navżaw lill-utenti minn qabel permezz tal-Applikazzjoni jew tal-websajt tagħna. It-Termini mibdula jidħlu fis-seħħ mal-pubblikazzjoni jew fid-data speċifikata minna.</p>
 
-<h3>2. License and Intellectual Property Rights</h3>
-<ul>
-    <li>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps, including designs, text, graphics, and source code, belong to us.</li>
-    <li>We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</li>
-</ul>
+        <h3>7. Liġi applikabbli u ġurisdizzjoni</h3>
+        <p>Dawn it-Termini huma rregolati mil-liġi Ġappuniża (mingħajr preġudizzju għad-dispożizzjonijiet obbligatorji tal-protezzjoni tal-konsumatur fil-pajjiż ta' residenza tal-utent). Il-Qorti Distrettwali ta' Tokjo (Tokyo District Court) għandha ġurisdizzjoni esklussiva fl-ewwel istanza għal kull tilwima relatata mal-Applikazzjonijiet.</p>
 
-<h3>3. Prohibited Conduct</h3>
-<p>When using the Apps, users must not engage in any of the following activities:</p>
-<ul>
-    <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
-    <li>Misusing an App's camera, microphone, or AI features (including MediaPipe) to create or generate inappropriate or harmful content, or content that infringes the rights of others, including privacy rights and rights of publicity.</li>
-    <li>Accessing our servers or networks, or third-party advertising or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
-    <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
-</ul>
+        <h3>8. Informazzjoni tal-operatur, kuntatt u politiki relatati</h3>
+        <div class="info-box">
+            <p><strong>Operatur / Bejjiegħ:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Email ta' kuntatt:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Applikazzjonijiet koperti u dikjarazzjonijiet statutorji:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Portal Legali</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Att Ġappuniż dwar Tranżazzjonijiet Kummerċjali Speċifikati</a>)</p>
+            <p><strong>Politika tal-Privatezza:</strong> <a href="https://mizotan.github.io/privacypolicy/mt_privacy.html">Politika tal-Privatezza (Malti)</a> / <a href="https://mizotan.github.io/privacypolicy/">Il-lingwi kollha</a></p>
+        </div>
+        <p class="meta-date">Stabbiliti: 16 ta' Ottubru 2026 / Aġġornati l-aħħar u effettivi: 14 ta' Diċembru 2026</p>
+        <hr>
+        <h2>TERMS OF SERVICE (English)</h2>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by these Terms, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-<h3>4. Disclaimer and Limitation of Liability</h3>
-<ul>
-    <li>The Apps are provided "AS IS" and "AS AVAILABLE" solely for entertainment purposes, including simulated effects and experiences. We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</li>
-    <li>We shall not be liable for any direct, indirect, incidental, consequential, or special damages or losses arising from the use of, or inability to use, the Apps, including but not limited to data loss, device malfunctions, or emotional distress.</li>
-</ul>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>These Terms apply to all users of the Apps. The <a href="ja_terms.html">Japanese version of these Terms</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
 
-<h3>5. In-App Purchases (Where Applicable)</h3>
-<ul>
-    <li>Unless explicitly stated otherwise, in-app purchases offered within an App (such as ad removal or additional feature unlocks) are one-time, non-consumable purchases and do not involve recurring subscriptions or automatic renewals.</li>
-    <li>All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
-    <li>If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
-    <li>Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
-  </ul>
+        <h3>2. License and Intellectual Property Rights</h3>
+        <p>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps (including designs, text, graphics, and source code) belong to us. We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</p>
 
-<h3>6. Changes to These Terms</h3>
-<ul>
-    <li>We may amend these Terms as necessary. Any amended Terms will take effect when posted or on the effective date specified by us.</li>
-</ul>
+        <h3>3. Prohibited Conduct</h3>
+        <p>When using the Apps, users must not engage in any of the following activities:</p>
+        <ul>
+            <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
+            <li>Misusing an App's camera, microphone, AI features (including MediaPipe), or user-to-user communication/sharing features to create, generate, transmit, or share inappropriate or harmful content or content that infringes the rights of others (including privacy rights and rights of publicity), or engaging in harassment or unauthorized transmission of personal or confidential information.</li>
+            <li>Accessing our servers or networks, or third-party advertising, billing, or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
+            <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
+        </ul>
 
-<h3>7. Governing Law and Jurisdiction</h3>
-<ul>
-    <li>These Terms are governed by the laws of Japan. The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</li>
-</ul>
+        <h3>4. Disclaimer and Limitation of Liability</h3>
+        <p>The Apps are provided "AS IS" and "AS AVAILABLE" for entertainment and visual/simulated experiences (even where an App may be used as a desk clock or auxiliary tool, we do not warrant accuracy, continuous availability, or fitness for commercial or mission-critical use). We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</p>
+        <p>We shall not be liable for any damages or losses arising from the use of, or inability to use, the Apps—including but not limited to data loss, device malfunctions, emotional distress, or disputes between users arising through user-to-user communication or sharing features—except in cases of our willful misconduct or gross negligence, or where liability cannot be excluded under the Consumer Contract Act of Japan or other applicable mandatory consumer protection laws. Where we are held liable (excluding willful misconduct or gross negligence), our aggregate liability shall be capped at the most recent in-app purchase amount paid by the user for the relevant App.</p>
 
-<h3>8. Contact</h3>
-<p>If you have any questions or inquiries, please contact us at bonsai.project.2026@gmail.com.</p>
+        <h3>5. In-App Purchases and Rewarded Features (Where Applicable)</h3>
+        <ul>
+            <li><strong>One-Time Purchases Only:</strong> All in-app purchases offered within an App (such as ad removal or additional feature unlocks) are strictly one-time, non-consumable purchases. We do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style paid mechanics.</li>
+            <li><strong>Payment Processing and Pending Purchases:</strong> All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
+            <li><strong>Restoring Purchases:</strong> If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
+            <li><strong>Scope of License:</strong> Purchased rights are valid only on the platform where purchased (Google Play) and within the specific App; they cannot be transferred to other operating systems or platforms. We do not guarantee perpetual availability in the event of OS specification changes or discontinuation of the App.</li>
+            <li><strong>Refunds and Cancellations:</strong> Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
+            <li><strong>Temporary Unlocks via Rewarded Ads:</strong> Temporary feature unlocks granted by watching rewarded video ads are time-limited benefits and are separate from permanent unlocks granted by one-time in-app purchases.</li>
+        </ul>
 
-<p>Last Updated / Effective Date: December 7, 2026</p>
-</div>
+        <h3>6. Changes to These Terms</h3>
+        <p>We may amend these Terms as necessary. If we make material changes, we will notify users in advance through the App or our website. Any amended Terms will take effect when posted or on the effective date specified by us.</p>
+
+        <h3>7. Governing Law and Jurisdiction</h3>
+        <p>These Terms are governed by the laws of Japan (without prejudice to mandatory consumer protection laws applicable in the user's jurisdiction of residence). The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</p>
+
+        <h3>8. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Privacy Policy:</strong> <a href="https://mizotan.github.io/privacypolicy/mt_privacy.html">Privacy Policy (English)</a> / <a href="https://mizotan.github.io/privacypolicy/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
+    </div>
+
 </div>
 </body>
 </html>

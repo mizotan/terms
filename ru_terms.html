@@ -5,153 +5,137 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>УСЛОВИЯ ИСПОЛЬЗОВАНИЯ (Русский/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        .policy a,
-        .policy a:visited,
-        .policy a:hover,
-        .policy a:active { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-<div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
-<div class="policy">
-    <h2>УСЛОВИЯ ИСПОЛЬЗОВАНИЯ (Русский)</h2>
-    <p>Bonsai Project / 盆栽企画 («мы», «нас» или «наш») устанавливает настоящие Условия использования («Условия»), которые регулируют использование всех приложений для смартфонов («Приложения»), разработанных и предоставляемых нами. (С конкретным списком Приложений, на которые распространяются данные Условия, можно ознакомиться на <a href="index.html">главной странице</a>).</p>
-    
-    <h3>1. Применимость и преобладающий язык</h3>
-    <ul>
-        <li>Данные Условия распространяются на всех пользователей Приложений.</li>
-        <li>Японская версия данных Условий является официальной. В случае любых несоответствий или разночтений между японской версией и любой переведенной версией, японская версия имеет преимущественную силу во всех отношениях.</li>
-    </ul>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_terms.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
+    <div class="policy">
+        <h2>УСЛОВИЯ ИСПОЛЬЗОВАНИЯ (Русский)</h2>
+        <p>Bonsai Project / 盆栽企画 («мы», «нас» или «наш») устанавливает настоящие Условия использования («Условия»), регулирующие использование наших мобильных приложений с рекламой и встроенными покупками («Приложения»). Подробный список Приложений, на которые распространяются настоящие Условия, размещен на нашем <a href="https://mizotan.github.io/bonsaiproject/legal.html">Правовом портале</a>.</p>
 
-    <h3>2. Лицензия и права интеллектуальной собственности</h3>
-    <ul>
-        <li>Все авторские и другие права интеллектуальной собственности на Приложения и весь контент в Приложениях, включая дизайн, текст, графику и исходный код, принадлежат нам.</li>
-        <li>Мы предоставляем пользователям неисключительную, непередаваемую лицензию на загрузку и использование Приложений исключительно в личных, некоммерческих целях.</li>
-    </ul>
-    
-    <h3>3. Запрещенные действия</h3>
-    <p>При использовании Приложений пользователям запрещается совершать следующие действия:</p>
-    <ul>
-        <li>Копирование, модификация, адаптация, декомпиляция, дизассемблирование или обратная разработка (реверс-инжиниринг) Приложения целиком или любой его части.</li>
-        <li>Неправомерное использование камеры, микрофона или функций искусственного интеллекта Приложения (включая MediaPipe) для создания или генерации неприемлемого или вредоносного контента, либо контента, нарушающего права других лиц, включая права на неприкосновенность частной жизни и право на публичность.</li>
-        <li>Несанкционированный доступ к нашим серверам или сетям, либо к сторонним рекламным или аналитическим SDK внутри Приложения, а также вмешательство в их работу.</li>
-        <li>Участие в любых других действиях, которые нарушают применимые законы или правила, общественный порядок и нормы морали, либо правила платформ, таких как Google Play.</li>
-    </ul>
-    
-    <h3>4. Отказ от ответственности и ограничение ответственности</h3>
-    <ul>
-        <li>Приложения предоставляются на условиях «КАК ЕСТЬ» (AS IS) и «КАК ДОСТУПНО» (AS AVAILABLE) исключительно в развлекательных целях, включая имитацию эффектов и опыта. Мы не даем никаких гарантий, явных или подразумеваемых, относительно точности, полноты, надежности или пригодности Приложений для какой-либо конкретной цели.</li>
-        <li>Мы не несем ответственности за любые прямые, косвенные, случайные, косвенные или специальные убытки или ущерб, возникающие в результате использования или невозможности использования Приложений, включая, помимо прочего, потерю данных, сбои в работе устройств или моральный ущерб.</li>
-    </ul>
-    
-    <h3>5. Покупки в приложении (если применимо)</h3>
-    <ul>
-    <li>Если прямо не указано иное, встроенные покупки в Приложении (например, отключение рекламы или разблокировка дополнительных функций) являются разовыми нерасходуемыми покупками и не предусматривают регулярных подписок или автоматического продления.</li>
-    <li>Все платежи обрабатываются через платёжную систему соответствующей платформы, такой как Google Play. При использовании способа оплаты, переходящего в статус ожидания (Pending), лицензия и режим без рекламы предоставляются только после подтверждения оплаты и завершения регистрации покупки на платформе.</li>
-    <li>При переустановке Приложения или смене устройства вы можете восстановить приобретённые права, войдя в ту же учётную запись платформы (например, аккаунт Google), с которой была совершена покупка, и запустив Приложение при подключении к сети либо воспользовавшись функцией «Restore Purchase» (Восстановить покупку).</li>
-    <li>За исключением случаев, предусмотренных правилами платформы или применимым законодательством, возврат средств, возврат товара или обмен завершённых покупок не допускаются. Если покупка была возвращена, отменена или отозвана через платформу, соответствующий режим без рекламы и разблокированные функции будут аннулированы при онлайн-проверке, и Приложение вернётся к бесплатной версии (с рекламой).</li>
-  </ul>
-    
-    <h3>6. Изменения в настоящих Условиях</h3>
-    <ul>
-        <li>Мы можем изменять данные Условия по мере необходимости. Любые измененные Условия вступают в силу с момента их публикации или в указанную нами дату вступления в силу.</li>
-    </ul>
+        <h3>1. Область применения и приоритетный язык</h3>
+        <p>Настоящие Условия применяются ко всем пользователям Приложений. <a href="ja_terms.html">Японская версия настоящих Условий</a> является официальной и имеет преимущественную силу. В случае каких-либо расхождений или различий в толковании между японской версией и любым переводом японская версия имеет приоритет во всех отношениях.</p>
 
-    <h3>7. Применимое право и юрисдикция</h3>
-    <ul>
-        <li>Данные Условия регулируются законодательством Японии. Токийский окружной суд обладает исключительной юрисдикцией в качестве суда первой инстанции в отношении любых споров, возникающих в связи с Приложениями.</li>
-    </ul>
+        <h3>2. Лицензия и права интеллектуальной собственности</h3>
+        <p>Все авторские права и иные права интеллектуальной собственности на Приложения и весь содержащийся в них контент (включая дизайн, тексты, графику и исходный код) принадлежат нам. Мы предоставляем пользователям неисключительную, непередаваемую лицензию на загрузку и использование Приложений исключительно в личных некоммерческих целях.</p>
 
-    <h3>8. Контактная информация</h3>
-    <p>Если у вас есть какие-либо вопросы или запросы, пожалуйста, свяжитесь с нами по адресу bonsai.project.2026@gmail.com.</p>
-    
-    <p>Последнее обновление / Дата вступления в силу: 7 декабря 2026 г.</p>
-</div>
+        <h3>3. Запрещенные действия</h3>
+        <p>При использовании Приложений пользователям запрещается совершать следующие действия:</p>
+        <ul>
+            <li>Копировать, изменять, адаптировать, декомпилировать, дизассемблировать или осуществлять обратную разработку Приложения полностью или частично.</li>
+            <li>Злоупотреблять камерой, микрофоном, функциями ИИ (включая MediaPipe) или функциями связи/обмена между пользователями для создания, генерации, передачи или распространения неприемлемого, вредоносного контента или контента, нарушающего права третьих лиц (включая право на неприкосновенность частной жизни и изображение), а также совершать домогательства или несанкционированную отправку личных или конфиденциальных данных.</li>
+            <li>Осуществлять несанкционированный доступ к нашим серверам или сетям либо к сторонним рекламным, платежным или аналитическим SDK внутри Приложения или вмешиваться в их работу.</li>
+            <li>Совершать любые иные действия, нарушающие применимое законодательство, общественный порядок и мораль или правила платформ, таких как Google Play.</li>
+        </ul>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>4. Отказ от гарантий и ограничение ответственности</h3>
+        <p>Приложения предоставляются «КАК ЕСТЬ» («AS IS») и «ПО МЕРЕ ДОСТУПНОСТИ» («AS AVAILABLE») для развлекательных и визуальных/имитационных целей (даже если Приложение используется как настольные часы или вспомогательный инструмент, мы не гарантируем точность, непрерывную доступность или пригодность для коммерческих или критически важных задач). Мы не предоставляем никаких явных или подразумеваемых гарантий относительно точности, полноты, надежности или пригодности для конкретной цели.</p>
+        <p>Мы не несем ответственности за убытки или ущерб, возникшие в результате использования или невозможности использования Приложений — включая потерю данных, сбои устройства, моральный вред или споры между пользователями, возникшие через функции связи или обмена, — за исключением случаев нашего умысла или грубой неосторожности либо случаев, когда исключение ответственности не допускается Законом Японии о потребительских договорах или иными императивными законами о защите прав потребителей. В случаях, когда мы несем ответственность (кроме умысла или грубой неосторожности), наша совокупная ответственность ограничивается суммой последней встроенной покупки, оплаченной пользователем для соответствующего Приложения.</p>
 
-<div class="policy">
-    <h2>TERMS OF SERVICE (English)</h2>
-<p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of all smartphone applications ("Apps") developed and provided by us. For a specific list of the Apps covered by these Terms, please refer to the <a href="index.html">home terms page</a>.</p>
+        <h3>5. Встроенные покупки и функции с вознаграждением (если применимо)</h3>
+        <ul>
+            <li><strong>Только разовые покупки:</strong> Все встроенные покупки (например, отключение рекламы или разблокировка дополнительных функций) являются исключительно разовыми нерасходуемыми покупками. Мы не предлагаем регулярные подписки, автоматические продления или случайные платные механики типа гача.</li>
+            <li><strong>Обработка платежей и отложенные покупки (Pending):</strong> Все платежи обрабатываются через платежную систему соответствующей платформы, например Google Play. При использовании способов оплаты со статусом ожидания (например, оплата в магазине или через оператора связи) лицензия и отсутствие рекламы предоставляются только после завершения подтверждения оплаты и признания покупки платформой.</li>
+            <li><strong>Восстановление покупок:</strong> При переустановке Приложения или смене устройства вы можете восстановить приобретенные права, войдя в ту же учетную запись платформы (например, аккаунт Google), с которой была совершена покупка, и запустив Приложение онлайн или используя функцию «Восстановить покупку (Restore Purchase)».</li>
+            <li><strong>Область действия лицензии:</strong> Приобретенные права действуют только на платформе покупки (Google Play) и в рамках конкретного Приложения; перенос на другие операционные системы или платформы невозможен. Мы не гарантируем бессрочную доступность в случае изменений спецификаций ОС или прекращения поддержки Приложения.</li>
+            <li><strong>Возврат и отмена:</strong> За исключением случаев, предусмотренных правилами платформы или законом, возврат, обмен или отмена завершенных покупок не принимаются. Если покупка возвращена, отменена или отозвана через платформу, статус без рекламы и открытые функции аннулируются при онлайн-проверке, и Приложение возвращается к бесплатной версии (с рекламой).</li>
+            <li><strong>Временная разблокировка через рекламу с вознаграждением:</strong> Временная разблокировка функций за просмотр видеорекламы с вознаграждением является ограниченной по времени привилегией и отделена от постоянной разблокировки за счет разовой встроенной покупки.</li>
+        </ul>
 
-<h3>1. Applicability and Governing Language</h3>
-<ul>
-    <li>These Terms apply to all users of the Apps.</li>
-    <li>The Japanese version of these Terms is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</li>
-</ul>
+        <h3>6. Изменения настоящих Условий</h3>
+        <p>Мы можем изменять настоящие Условия по мере необходимости. О существенных изменениях мы заранее уведомим пользователей через Приложение или наш веб-сайт. Измененные Условия вступают в силу с момента публикации или с указанной нами даты вступления в силу.</p>
 
-<h3>2. License and Intellectual Property Rights</h3>
-<ul>
-    <li>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps, including designs, text, graphics, and source code, belong to us.</li>
-    <li>We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</li>
-</ul>
+        <h3>7. Применимое право и юрисдикция</h3>
+        <p>Настоящие Условия регулируются законодательством Японии (без ущерба для императивных норм защиты прав потребителей, действующих в юрисдикции проживания пользователя). Исключительной подсудностью первой инстанции по любым спорам, связанным с Приложениями, обладает Окружной суд Токио.</p>
 
-<h3>3. Prohibited Conduct</h3>
-<p>When using the Apps, users must not engage in any of the following activities:</p>
-<ul>
-    <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
-    <li>Misusing an App's camera, microphone, or AI features (including MediaPipe) to create or generate inappropriate or harmful content, or content that infringes the rights of others, including privacy rights and rights of publicity.</li>
-    <li>Accessing our servers or networks, or third-party advertising or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
-    <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
-</ul>
+        <h3>8. Сведения об операторе, контакты и связанные документы</h3>
+        <div class="info-box">
+            <p><strong>Оператор / Продавец:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Контактный e-mail:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Список Приложений и обязательные сведения:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Правовой портал</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Закон Японии об определенных коммерческих сделках</a>)</p>
+            <p><strong>Политика конфиденциальности:</strong> <a href="https://mizotan.github.io/privacypolicy/ru_privacy.html">Политика конфиденциальности (Русский)</a> / <a href="https://mizotan.github.io/privacypolicy/">Все языки</a></p>
+        </div>
+        <p class="meta-date">Дата создания: 16 октября 2026 г. / Последнее обновление и вступление в силу: 14 декабря 2026 г.</p>
+        <hr>
+        <h2>TERMS OF SERVICE (English)</h2>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") establishes these Terms of Service ("Terms") governing the use of our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by these Terms, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-<h3>4. Disclaimer and Limitation of Liability</h3>
-<ul>
-    <li>The Apps are provided "AS IS" and "AS AVAILABLE" solely for entertainment purposes, including simulated effects and experiences. We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</li>
-    <li>We shall not be liable for any direct, indirect, incidental, consequential, or special damages or losses arising from the use of, or inability to use, the Apps, including but not limited to data loss, device malfunctions, or emotional distress.</li>
-</ul>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>These Terms apply to all users of the Apps. The <a href="ja_terms.html">Japanese version of these Terms</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
 
-<h3>5. In-App Purchases (Where Applicable)</h3>
-<ul>
-    <li>Unless explicitly stated otherwise, in-app purchases offered within an App (such as ad removal or additional feature unlocks) are one-time, non-consumable purchases and do not involve recurring subscriptions or automatic renewals.</li>
-    <li>All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
-    <li>If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
-    <li>Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
-  </ul>
+        <h3>2. License and Intellectual Property Rights</h3>
+        <p>All copyrights and other intellectual property rights in and to the Apps and all content within the Apps (including designs, text, graphics, and source code) belong to us. We grant users a non-exclusive, non-transferable license to download and use the Apps solely for personal, non-commercial purposes.</p>
 
-<h3>6. Changes to These Terms</h3>
-<ul>
-    <li>We may amend these Terms as necessary. Any amended Terms will take effect when posted or on the effective date specified by us.</li>
-</ul>
+        <h3>3. Prohibited Conduct</h3>
+        <p>When using the Apps, users must not engage in any of the following activities:</p>
+        <ul>
+            <li>Copying, modifying, adapting, decompiling, disassembling, or reverse engineering all or any part of an App.</li>
+            <li>Misusing an App's camera, microphone, AI features (including MediaPipe), or user-to-user communication/sharing features to create, generate, transmit, or share inappropriate or harmful content or content that infringes the rights of others (including privacy rights and rights of publicity), or engaging in harassment or unauthorized transmission of personal or confidential information.</li>
+            <li>Accessing our servers or networks, or third-party advertising, billing, or analytics SDKs within an App, without authorization, or interfering with their operation.</li>
+            <li>Engaging in any other conduct that violates applicable laws or regulations, public order and morals, or the rules of platforms such as Google Play.</li>
+        </ul>
 
-<h3>7. Governing Law and Jurisdiction</h3>
-<ul>
-    <li>These Terms are governed by the laws of Japan. The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</li>
-</ul>
+        <h3>4. Disclaimer and Limitation of Liability</h3>
+        <p>The Apps are provided "AS IS" and "AS AVAILABLE" for entertainment and visual/simulated experiences (even where an App may be used as a desk clock or auxiliary tool, we do not warrant accuracy, continuous availability, or fitness for commercial or mission-critical use). We make no warranties of any kind, express or implied, regarding the accuracy, completeness, reliability, or fitness of the Apps for any particular purpose.</p>
+        <p>We shall not be liable for any damages or losses arising from the use of, or inability to use, the Apps—including but not limited to data loss, device malfunctions, emotional distress, or disputes between users arising through user-to-user communication or sharing features—except in cases of our willful misconduct or gross negligence, or where liability cannot be excluded under the Consumer Contract Act of Japan or other applicable mandatory consumer protection laws. Where we are held liable (excluding willful misconduct or gross negligence), our aggregate liability shall be capped at the most recent in-app purchase amount paid by the user for the relevant App.</p>
 
-<h3>8. Contact</h3>
-<p>If you have any questions or inquiries, please contact us at bonsai.project.2026@gmail.com.</p>
+        <h3>5. In-App Purchases and Rewarded Features (Where Applicable)</h3>
+        <ul>
+            <li><strong>One-Time Purchases Only:</strong> All in-app purchases offered within an App (such as ad removal or additional feature unlocks) are strictly one-time, non-consumable purchases. We do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style paid mechanics.</li>
+            <li><strong>Payment Processing and Pending Purchases:</strong> All payments are processed through the payment system of the relevant platform, such as Google Play. When using a payment method that enters a pending state (such as convenience store or carrier billing), the license and ad-free status are granted only after payment confirmation and purchase acknowledgment are completed on the platform.</li>
+            <li><strong>Restoring Purchases:</strong> If you reinstall the App or change devices, you can restore your purchased rights by signing in with the same platform account (e.g., Google account) used for the purchase and launching the App while online or using the in-app "Restore Purchase" feature.</li>
+            <li><strong>Scope of License:</strong> Purchased rights are valid only on the platform where purchased (Google Play) and within the specific App; they cannot be transferred to other operating systems or platforms. We do not guarantee perpetual availability in the event of OS specification changes or discontinuation of the App.</li>
+            <li><strong>Refunds and Cancellations:</strong> Except where required by platform rules or applicable law, refunds, returns, or exchanges for completed purchases will not be accepted. If a purchase is refunded, cancelled, or revoked through the platform, the corresponding ad-free status and unlocked features will be revoked upon online verification, and the App will revert to the free (ad-supported) version.</li>
+            <li><strong>Temporary Unlocks via Rewarded Ads:</strong> Temporary feature unlocks granted by watching rewarded video ads are time-limited benefits and are separate from permanent unlocks granted by one-time in-app purchases.</li>
+        </ul>
 
-<p>Last Updated / Effective Date: December 7, 2026</p>
-</div>
+        <h3>6. Changes to These Terms</h3>
+        <p>We may amend these Terms as necessary. If we make material changes, we will notify users in advance through the App or our website. Any amended Terms will take effect when posted or on the effective date specified by us.</p>
+
+        <h3>7. Governing Law and Jurisdiction</h3>
+        <p>These Terms are governed by the laws of Japan (without prejudice to mandatory consumer protection laws applicable in the user's jurisdiction of residence). The Tokyo District Court shall have exclusive jurisdiction as the court of first instance over any disputes arising in connection with the Apps.</p>
+
+        <h3>8. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Privacy Policy:</strong> <a href="https://mizotan.github.io/privacypolicy/ru_privacy.html">Privacy Policy (English)</a> / <a href="https://mizotan.github.io/privacypolicy/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
+    </div>
+
 </div>
 </body>
 </html>
